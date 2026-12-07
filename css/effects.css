@@ -1,0 +1,98 @@
+/* Effects layer — cinematic polish for Lượt Giặt */
+
+/* ---------- Hero entrance ---------- */
+.hero > *{will-change:transform,opacity}
+.fx-hero .hero-noise,.fx-hero .hero-grid{animation:fxFade .8s ease both}
+.fx-hero .hero-kicker{animation:fxRise .7s .05s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .eyebrow{animation:fxPop .6s .15s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero h1{animation:fxRise .8s .25s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-sub{animation:fxRise .7s .4s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-desc{animation:fxRise .7s .5s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-actions{animation:fxRise .7s .6s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-meta{animation:fxRise .7s .7s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-art{animation:fxArt .9s .35s cubic-bezier(.2,.8,.2,1) both}
+.fx-hero .hero-foot{animation:fxFade .8s .8s ease both}
+@keyframes fxRise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes fxPop{from{opacity:0;transform:translateY(18px) scale(.92)}to{opacity:1;transform:none}}
+@keyframes fxFade{from{opacity:0}to{opacity:1}}
+@keyframes fxArt{from{opacity:0;transform:translateY(50px) rotate(4deg) scale(.96)}to{opacity:1;transform:rotate(1deg)}}
+
+/* ---------- Scroll reveal (extended) ---------- */
+.fx-reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.fx-reveal.fx-left{transform:translateX(-36px)}
+.fx-reveal.fx-right{transform:translateX(36px)}
+.fx-reveal.fx-scale{transform:scale(.94)}
+.fx-reveal.shown{opacity:1;transform:none}
+
+/* ---------- Section heads ---------- */
+.display-title em{position:relative;display:inline-block}
+.display-title em::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.14em;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.8,.2,1) .15s}
+.display-title.shown em::after,.shown .display-title em::after{transform:scaleX(1)}
+
+/* ---------- Marquee ticker ---------- */
+.fx-ticker{overflow:hidden;background:var(--ink);color:var(--yellow);border-top:2px solid var(--red);border-bottom:2px solid var(--red);padding:14px 0;position:relative;z-index:2}
+.fx-ticker-track{display:flex;width:max-content;animation:fxMarquee 26s linear infinite}
+.fx-ticker:hover .fx-ticker-track{animation-play-state:paused}
+.fx-ticker-track span{font:900 15px var(--display);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:26px}
+.fx-ticker-track span::after{content:"✦";color:var(--red);font-size:11px}
+@keyframes fxMarquee{to{transform:translateX(-50%)}}
+
+/* ---------- Buttons: shine sweep ---------- */
+.btn,.top-proto,.source-controls button,.feedback-actions button{position:relative;overflow:hidden}
+.btn::after,.top-proto::after,.source-controls button::after,.feedback-actions button::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after,.top-proto:hover::after,.source-controls button:hover::after,.feedback-actions button:hover::after{left:130%}
+.btn{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{transform:translate(-4px,-4px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+
+/* ---------- Cards & panels ---------- */
+.hypothesis-grid article,.tool-card,.layer-card,.score-panel,.proto-cta,.impact-grid>*,.resource-grid a,.process-item{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s cubic-bezier(.2,.8,.2,1),background .25s ease}
+.hypothesis-grid article:hover,.layer-card:hover{transform:translateY(-8px);box-shadow:0 14px 0 rgba(16,16,16,.9)}
+.tool-card:hover{transform:translateY(-6px)}
+.proto-cta:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--red)}
+.resource-grid a{position:relative;overflow:hidden}
+.resource-grid a b{transition:transform .35s cubic-bezier(.2,.8,.2,1),color .25s}
+.resource-grid a:hover b{transform:translateX(8px);color:#fff}
+
+/* ---------- Prototype iframe ---------- */
+.iframe-shell{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s cubic-bezier(.2,.8,.2,1)}
+.iframe-shell:hover{transform:translateY(-6px);box-shadow:12px 12px 0 var(--red)}
+.iframe-shell iframe{transition:filter .4s ease}
+.iframe-shell:hover iframe{filter:saturate(1.06)}
+
+/* ---------- Prototype section accent ---------- */
+.prototype-section{position:relative}
+.prototype-section::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,var(--yellow) 40px 80px,var(--ink) 80px 120px)}
+
+/* ---------- Hero art float ---------- */
+.fx-hero-live .hero-art{animation:fxFloat 7s 1.4s ease-in-out infinite}
+@keyframes fxFloat{0%,100%{transform:rotate(1deg) translateY(0)}50%{transform:rotate(1.4deg) translateY(-10px)}}
+
+/* ---------- Live dot pulse ---------- */
+.live-dot{animation:fxPulse 1.6s ease-in-out infinite}
+@keyframes fxPulse{0%,100%{box-shadow:0 0 0 4px rgba(0,0,0,.13)}50%{box-shadow:0 0 0 9px rgba(0,0,0,.05)}}
+
+/* ---------- Back to top ---------- */
+.fx-top{position:fixed;right:22px;bottom:22px;z-index:120;width:48px;height:48px;background:var(--red);color:#fff;border:2px solid var(--ink);font:900 18px var(--display);cursor:pointer;box-shadow:4px 4px 0 var(--ink);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s,background .2s}
+.fx-top.show{opacity:1;transform:none;pointer-events:auto}
+.fx-top:hover{background:var(--yellow);color:var(--ink)}
+
+/* ---------- Details panels ---------- */
+.source-panel summary{transition:background .25s}
+.source-panel[open] summary{background:rgba(227,38,46,.06)}
+.source-panel{transition:box-shadow .3s}
+.source-panel[open]{box-shadow:0 10px 30px rgba(16,16,16,.08)}
+
+/* ---------- Footer ---------- */
+.footer h2{background:linear-gradient(90deg,var(--red),var(--yellow));-webkit-background-clip:text;background-clip:text;color:transparent;transition:background-position .6s}
+.footer h2{background-size:200% 100%}
+.footer:hover h2{background-position:100% 0}
+
+/* ---------- Reduced motion ---------- */
+@media(prefers-reduced-motion:reduce){
+  .fx-hero *, .fx-hero-live .hero-art, .live-dot{animation:none!important}
+  .fx-reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .fx-ticker-track{animation:none}
+  .display-title em::after{transform:scaleX(1)}
+  .fx-top{transition:none}
+}
