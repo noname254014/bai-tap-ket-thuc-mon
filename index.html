@@ -1,0 +1,2263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e3262e">
+  <meta name="description" content="Lượt Giặt — Đề án cải tiến dịch vụ máy giặt dùng chung bằng Design Thinking, học phần SKD1111.">
+  <title>LƯỢT GIẶT — SKD1111 / Design Studio</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/presentation.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <div class="scroll-progress"><span id="progress-fill"></span></div>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">LG</span><span>SKD1111 <i>/</i> LƯỢT GIẶT</span></a>
+    <nav class="desktop-nav" aria-label="Điều hướng chính">
+      <a href="#problem">VẤN ĐỀ</a><a href="#method">QUY TRÌNH</a><a href="#ideate">Ý TƯỞNG</a><a href="#solution">GIẢI PHÁP</a><a href="#test">KIỂM THỬ</a>
+    </nav>
+    <div class="top-actions"><a class="top-proto" href="prototype.html?demo=1&v=A">MỞ PROTOTYPE <span>↗</span></a><button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button></div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav"><a href="#problem">Vấn đề</a><a href="#method">Quy trình</a><a href="#ideate">Ý tưởng</a><a href="#solution">Giải pháp</a><a href="#test">Kiểm thử</a><a href="#source">Toàn bộ tài liệu</a></nav>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-noise"></div><div class="hero-grid"></div>
+      <div class="hero-kicker"><span class="live-dot"></span> PTIT / SKD1111 / FINAL PROJECT <span class="hero-date">05—08.12.2026</span></div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow">A SHARED LAUNDRY SERVICE / DESIGN THINKING</p>
+          <h1>LƯỢT<br><em>GIẶT</em><span class="period">.</span></h1>
+          <p class="hero-sub">Một chiếc máy. Nhiều phòng. Không ai biết khi nào đến lượt.</p>
+          <p class="hero-desc">Một đề xuất cải tiến dịch vụ máy giặt dùng chung tại nhà trọ / ký túc xá sinh viên — bắt đầu bằng việc hiểu người dùng, không bắt đầu bằng việc viết ứng dụng.</p>
+          <div class="hero-actions"><a class="btn btn-light" href="#problem">KHÁM PHÁ ĐỀ ÁN <span>↓</span></a><a class="btn btn-outline" href="prototype.html?demo=1&v=A" target="_blank" rel="noopener">THỬ BẢN MẪU <span>↗</span></a></div>
+          <div class="hero-meta"><span>01 / HUMAN PROBLEM</span><span>02 / DESIGN PROCESS</span><span>03 / WORKING PROTOTYPE</span></div>
+        </div>
+        <div class="hero-art" aria-label="Minh họa máy giặt và vòng quay hàng chờ">
+          <div class="art-topline"><span>FIG. 01</span><span>QUEUE / TIMER / HANDOFF</span></div>
+          <svg class="washer-svg" viewBox="0 0 600 660" role="img" aria-labelledby="washerTitle washerDesc">
+            <title id="washerTitle">Máy giặt Lượt Giặt</title><desc id="washerDesc">Minh họa máy giặt với cửa tròn, đồng hồ và các thẻ trạng thái.</desc>
+            <defs>
+              <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff9ed"/><stop offset="1" stop-color="#d6cfc1"/></linearGradient>
+              <radialGradient id="glassGrad"><stop offset="0" stop-color="#e3262e"/><stop offset=".56" stop-color="#76181e"/><stop offset="1" stop-color="#181818"/></radialGradient>
+              <filter id="drop"><feGaussianBlur stdDeviation="12"/></filter>
+            </defs>
+            <ellipse cx="300" cy="594" rx="195" ry="25" fill="#000" opacity=".32" filter="url(#drop)"/>
+            <path d="M132 65 Q132 48 151 48 H451 Q470 48 470 67 V570 Q470 589 451 589 H151 Q132 589 132 570Z" fill="url(#bodyGrad)" stroke="#101010" stroke-width="9"/>
+            <path d="M132 72 H470 V158 H132Z" fill="#171717"/>
+            <circle cx="185" cy="113" r="22" fill="#eee7d9" stroke="#0b0b0b" stroke-width="5"/><circle cx="185" cy="113" r="7" fill="#e3262e"/>
+            <rect x="239" y="91" width="123" height="44" rx="4" fill="#242424" stroke="#5c5c5c" stroke-width="2"/><text x="300" y="120" text-anchor="middle" fill="#ff4d4d" font-family="monospace" font-size="25" letter-spacing="3">23:00</text>
+            <circle cx="410" cy="112" r="11" fill="#e3262e"/><circle cx="439" cy="112" r="11" fill="#e8d7b9"/>
+            <circle cx="301" cy="362" r="171" fill="#111" stroke="#292929" stroke-width="17"/><circle cx="301" cy="362" r="145" fill="url(#glassGrad)" stroke="#e8dfd0" stroke-width="7"/>
+            <path d="M202 301 C243 243 336 236 396 296 C426 340 391 446 332 475 C260 482 204 427 202 365Z" fill="none" stroke="#f1b8a9" stroke-width="13" opacity=".35"/>
+            <path d="M227 379 C267 325 337 315 382 360" fill="none" stroke="#f6eee2" stroke-width="10" opacity=".32" stroke-linecap="round"/>
+            <circle cx="301" cy="362" r="8" fill="#f5eadc"/>
+            <g transform="translate(415 245) rotate(12)"><rect width="146" height="61" fill="#ffe45b" stroke="#111" stroke-width="4"/><text x="73" y="25" text-anchor="middle" fill="#111" font-size="12" font-family="monospace" font-weight="bold">QUEUE / 03</text><text x="73" y="45" text-anchor="middle" fill="#111" font-size="16" font-family="monospace" font-weight="bold">ROOM 305</text></g>
+            <g transform="translate(22 467) rotate(-9)"><rect width="158" height="63" fill="#e3262e" stroke="#111" stroke-width="4"/><text x="79" y="26" text-anchor="middle" fill="#fff" font-size="12" font-family="monospace" font-weight="bold">STATUS</text><text x="79" y="47" text-anchor="middle" fill="#fff" font-size="17" font-family="monospace" font-weight="bold">RUNNING</text></g>
+            <path d="M77 190 C20 229 7 291 23 345" fill="none" stroke="#ffe45b" stroke-width="4" stroke-dasharray="6 10"/><path d="M16 329 L23 350 L38 335" fill="none" stroke="#ffe45b" stroke-width="4"/>
+            <path d="M488 395 C548 438 560 490 536 537" fill="none" stroke="#ffe45b" stroke-width="4" stroke-dasharray="6 10"/><path d="M519 527 L535 542 L547 523" fill="none" stroke="#ffe45b" stroke-width="4"/>
+            <text x="301" y="630" text-anchor="middle" fill="#f8eee0" font-family="monospace" font-size="13" letter-spacing="5">WASH / WAIT / HANDOFF</text>
+          </svg>
+          <div class="art-bottomline"><span>DESIGN OBJECT 001</span><span>SCROLL / EXPLORE</span></div>
+        </div>
+      </div>
+      <div class="hero-foot"><span>HỌC PHẦN KỸ NĂNG ĐỔI MỚI SÁNG TẠO</span><span>HÀ NỘI / 2026</span><span>01—08</span></div>
+    </section>
+
+    <section class="manifesto section-paper" id="problem">
+      <div class="section-head"><span>01 / THE FRICTION</span><span>H1—H6 / INITIAL HYPOTHESES</span></div>
+      <div class="manifesto-grid"><div><p class="micro">ĐIỂM BẮT ĐẦU KHÔNG PHẢI LÀ APP</p><h2 class="display-title">ĐI LÊN.<br>THẤY MÁY BẬN.<br><em>ĐI XUỐNG.</em></h2></div><div class="manifesto-copy"><p class="pullquote">“Bạn đã bao giờ leo lên sân thượng ba lần trong một tối mà vẫn chưa giặt được đồ chưa?”</p><p>Đây là câu hỏi mở đầu trong kịch bản thuyết trình của tài liệu. Sáu nội dung dưới đây là <strong>giả thuyết cần kiểm chứng</strong>, chưa phải kết quả khảo sát hay kết luận nghiên cứu.</p><div class="caution"><b>ĐỌC ĐÚNG TRẠNG THÁI</b><span>H1–H6 là điểm xuất phát để phỏng vấn / quan sát. Nếu dữ liệu thật dẫn tới vấn đề khác, phải thay POV.</span></div></div></div>
+      <div class="hypothesis-grid">
+        <article><b>H1</b><h3>Không biết máy trống</h3><p>Đi lại vô ích vì chỉ biết trạng thái khi tới khu giặt.</p><small>STATUS VISIBILITY</small></article>
+        <article><b>H2</b><h3>Quên giờ lấy đồ</h3><p>Đồ nằm lại trong máy, chiếm chỗ và khiến người sau phải chờ.</p><small>HANDOFF FRICTION</small></article>
+        <article><b>H3</b><h3>Xếp lượt mơ hồ</h3><p>Nhắn tin hoặc thỏa thuận miệng dễ nhầm thứ tự.</p><small>QUEUE CLARITY</small></article>
+        <article><b>H4</b><h3>Nhu cầu dồn đỉnh</h3><p>Nhiều người có nhu cầu vào cùng giờ cao điểm.</p><small>PEAK DEMAND</small></article>
+        <article><b>H5</b><h3>Khó báo sự cố</h3><p>Máy hỏng / bẩn không có đầu mối thông tin rõ ràng.</p><small>MAINTENANCE SIGNAL</small></article>
+        <article><b>H6</b><h3>Ngại nhắc người khác</h3><p>Người dùng không muốn tạo va chạm khi cần lấy đồ.</p><small>SOCIAL FRICTION</small></article>
+      </div>
+    </section>
+
+    <section class="dark-section method" id="method">
+      <div class="section-head light-head"><span>02 / DESIGN PROCESS</span><span>EMPATHIZE → TEST / ITERATIVE</span></div>
+      <div class="section-intro"><p class="micro">HUMAN-CENTERED DESIGN</p><h2 class="display-title light">KHÔNG ĐI THẲNG.<br><em>ĐI THEO VÒNG LẶP.</em></h2><p class="intro-note">Năm bước không phải checklist tuyến tính. Dữ liệu mới có thể đưa nhóm quay lại định nghĩa vấn đề hoặc phát triển nguyên mẫu.</p></div>
+      <div class="process-track">
+        <article class="process-item"><div class="process-top"><span>01</span><b>LISTEN</b></div><h3>EMPATHIZE</h3><p>Phỏng vấn bán cấu trúc · quan sát giờ cao điểm · khảo sát trực tuyến · persona · empathy map · journey map.</p><small>ĐẦU RA / INSIGHT VÀ BẰNG CHỨNG</small></article>
+        <article class="process-item"><div class="process-top"><span>02</span><b>FRAME</b></div><h3>DEFINE</h3><p>Affinity · 5W1H · 5 Whys · Ishikawa · phản biện giả định · POV · How Might We.</p><small>ĐẦU RA / POV KHÔNG CHỨA GIẢI PHÁP</small></article>
+        <article class="process-item"><div class="process-top"><span>03</span><b>EXPLORE</b></div><h3>IDEATE</h3><p>Brainstorming → Mind Map → SCAMPER → bỏ phiếu → bảng tính điểm có trọng số.</p><small>ĐẦU RA / Ý TƯỞNG ĐƯỢC CHỌN</small></article>
+        <article class="process-item"><div class="process-top"><span>04</span><b>MAKE</b></div><h3>PROTOTYPE</h3><p>v0 giấy → v1 web → v2 sau khi sửa. Kết hợp QR, rổ chờ, biển quy ước và web.</p><small>ĐẦU RA / MẪU CÓ THỂ TƯƠNG TÁC</small></article>
+        <article class="process-item"><div class="process-top"><span>05</span><b>LEARN</b></div><h3>TEST</h3><p>2 vòng · 3–4 người/vòng theo kế hoạch · T1–T5 · nghĩ thành tiếng · A/B mini · Feedback Grid.</p><small>ĐẦU RA / BÀI HỌC VÀ VÒNG LẶP MỚI</small></article>
+      </div>
+      <div class="loop-note"><span class="loop-symbol">↺</span><p><strong>TEST không phải dấu chấm hết.</strong> Phản hồi phải quay lại thành quyết định: giữ, sửa, bỏ hoặc thử giả thuyết khác.</p></div>
+    </section>
+
+    <section class="section-paper toolset" id="ideate">
+      <div class="section-head"><span>03 / CÂU 1 → CÂU 2</span><span>THREE CREATIVE TECHNIQUES</span></div>
+      <div class="section-intro light-intro"><p class="micro">MỞ RỘNG → TỔ CHỨC → ĐÀO SÂU</p><h2 class="display-title">BA CÔNG CỤ.<br><em>MỘT DÒNG TƯ DUY.</em></h2><p class="intro-note">Ba kỹ thuật không thay thế nhau. Chúng được nối tiếp để tạo ra kho ý tưởng, cấu trúc hóa ý và cải tiến phương án.</p></div>
+      <div class="tool-grid">
+        <article class="tool-card tool-red"><span>01 / QUANTITY</span><h3>BRAIN<br>STORMING</h3><p>Ưu tiên số lượng, hoãn phán xét, đón nhận ý tưởng lạ và xây tiếp trên ý của người khác. Nhóm lý tưởng theo tài liệu: 5–7 người.</p><ul><li>Danh nghĩa nhóm</li><li>Truyền đuốc</li><li>Bản đồ ý tưởng</li><li>Cá nhân</li></ul><small>CHƯA ĐÁNH GIÁ KHI ĐANG SINH Ý</small></article>
+        <article class="tool-card tool-cream"><span>02 / STRUCTURE</span><h3>MIND<br>MAP</h3><p>Đặt chủ đề ở trung tâm, nhánh chính biểu diễn ý lớn, nhánh phụ mở rộng chi tiết; kết nối bằng từ khóa, màu sắc, biểu tượng.</p><ul><li>Chủ đề trung tâm</li><li>Nhánh chính / phụ</li><li>Màu sắc phân nhóm</li><li>Từ khóa ngắn và hình ảnh</li></ul><small>GOM NHÓM VÀ THẤY TOÀN CẢNH</small></article>
+        <article class="tool-card tool-black"><span>03 / DEPTH</span><h3>SCAM<br>PER</h3><p>Đặt bảy nhóm câu hỏi khác biệt lên một sản phẩm, dịch vụ, quy trình hoặc mô hình đã có để khám phá hướng đổi mới.</p><ul><li>S / C / A / M</li><li>P / E / R</li><li>Ghi lại trước, lọc sau</li><li>Đào sâu từng phương án</li></ul><small>BIẾN ĐỔI CÁI ĐÃ CÓ</small></article>
+      </div>
+      <div class="sequence-band"><span>BRAINSTORMING</span><b>→</b><span>MIND MAP</span><b>→</b><span>SCAMPER</span><b>→</b><span>WEIGHTED SCORE</span></div>
+      <div class="score-panel">
+        <div><span class="micro">BẢNG ĐIỂM TRONG TÀI LIỆU</span><h3>Phương án B dẫn đầu<br><em>87 / 105</em></h3><p>Các điểm ở bảng này được ghi là <strong>[GIẢ ĐỊNH]</strong> và tài liệu yêu cầu nhóm chấm lại độc lập. Đây là minh họa phương pháp tính, không được dùng làm kết quả thực tế nếu chưa có phiếu chấm của nhóm.</p></div>
+        <div class="score-bars">
+          <div class="score-row"><span>A / ZALO + LỊCH GIẤY</span><b>65</b><div><i style="width:61.9%"></i></div></div>
+          <div class="score-row winner"><span>B / QR + WEB + QUY ƯỚC</span><b>87</b><div><i style="width:82.9%"></i></div></div>
+          <div class="score-row"><span>C / Ổ CẮM + APP</span><b>58</b><div><i style="width:55.2%"></i></div></div>
+          <div class="score-equation">Sᵢ = Σ wₖ · sᵢₖ &nbsp; / &nbsp; Σwₖ = 21 &nbsp; / &nbsp; Smax = 105</div>
+        </div>
+      </div>
+      <div class="scamper-mini"><span>S</span><span>C</span><span>A</span><span>M</span><span>P</span><span>E</span><span>R</span><p>Thay thế · Kết hợp · Thích ứng · Điều chỉnh · Dùng cho mục đích khác · Loại bỏ · Sắp xếp lại</p></div>
+    </section>
+
+    <section class="solution dark-section" id="solution">
+      <div class="section-head light-head"><span>04 / THE PROPOSAL</span><span>LOW-COST / NO HARDWARE MODIFICATION</span></div>
+      <div class="solution-title"><p class="micro">THREE LAYERS / ONE HANDOFF</p><h2 class="display-title light">BIẾT LƯỢT.<br><em>BIẾT GIỜ.</em><br>KHÔNG CẦN CÀI APP.</h2></div>
+      <div class="layer-grid">
+        <article class="layer-card"><span>01 / PHYSICAL</span><div class="layer-icon">⌗</div><h3>VẬT LÝ</h3><p>Mã QR dán trên máy · rổ chờ đồ · biển quy ước ba dòng.</p><small>KHÔNG CAN THIỆP PHẦN CỨNG</small></article>
+        <article class="layer-card layer-highlight"><span>02 / DIGITAL</span><div class="layer-icon">▣</div><h3>LỚP SỐ</h3><p>Trang web mở bằng camera · số phòng · trạng thái · hàng chờ · hẹn giờ · báo sự cố.</p><small>KHÔNG APP / KHÔNG TÀI KHOẢN</small></article>
+        <article class="layer-card"><span>03 / SOCIAL RULES</span><div class="layer-icon">◷</div><h3>QUY ƯỚC</h3><p>Nhắc trước 5 phút · nhắc khi xong · quá G phút thì nhắc nhẹ và dùng rổ chờ nếu người dùng chấp nhận.</p><small>G MẶC ĐỊNH 10′ — CẦN XÁC NHẬN</small></article>
+      </div>
+      <div class="handoff-flow"><div>QUÉT QR</div><b>→</b><div>XEM TRẠNG THÁI</div><b>→</b><div>XẾP LƯỢT</div><b>→</b><div>NHẮC GIỜ</div><b>→</b><div>BÀN GIAO</div></div>
+      <div class="screen-map"><div class="screen-map-head"><span>S1—S6 / SCREEN MAP</span><span>PROTOTYPE ARCHITECTURE</span></div><div class="screen-list"><article><b>S1</b><span>Trạng thái máy</span><small>Trống / Đang giặt / Xong</small></article><article><b>S2</b><span>Xếp lượt</span><small>Số phòng / thứ tự / giờ dự kiến</small></article><article><b>S3</b><span>Bắt đầu giặt</span><small>Nhanh / Thường / Nặng</small></article><article><b>S4</b><span>Đang giặt</span><small>Đếm ngược / thêm 5′ / lấy đồ</small></article><article><b>S5</b><span>Nhắc & bàn giao</span><small>Nhắc trước / nhắc nhẹ</small></article><article><b>S6</b><span>Báo sự cố</span><small>Hỏng / hết nước / bẩn</small></article></div></div>
+    </section>
+
+    <section class="prototype-section section-paper" id="prototype">
+      <div class="section-head"><span>05 / INTERACTIVE PROTOTYPE</span><span>W2 / HTML · CSS · JAVASCRIPT</span></div>
+      <div class="prototype-head"><div><p class="micro">TRY THE SERVICE</p><h2 class="display-title">ĐỪNG CHỈ<br><em>NHÌN SLIDE.</em></h2><p>Bản mẫu tương tác để mô phỏng trạng thái máy, hàng chờ FIFO, thời gian ân hạn G và thời gian giữ chỗ HOLD. Dữ liệu chỉ lưu trong trình duyệt hiện tại.</p></div><div class="proto-cta"><a class="btn btn-dark" href="prototype.html?demo=1&v=A" target="_blank" rel="noopener">MỞ BẢN MẪU TOÀN MÀN HÌNH ↗</a><p>Demo ×60 · Biến thể A · Có nút đặt lại dữ liệu</p></div></div>
+      <div class="iframe-shell"><div class="iframe-bar"><span><i></i><i></i><i></i> &nbsp; LUOTGIAT.LOCAL / W2</span><a href="prototype.html?demo=1&v=A" target="_blank" rel="noopener">OPEN ↗</a></div><iframe src="prototype.html?demo=1&v=A" title="Prototype Lượt Giặt" loading="lazy"></iframe></div>
+      <div class="prototype-foot"><span>01 / USER TASKS T1—T5</span><span>02 / LOCAL STORAGE ONLY</span><span>03 / NO REAL PUSH NOTIFICATIONS</span></div>
+    </section>
+
+    <section class="dark-section testing" id="test">
+      <div class="section-head light-head"><span>06 / TEST & ITERATION</span><span>2 ROUNDS / 4 HYPOTHESES</span></div>
+      <div class="section-intro"><p class="micro">MEASURE BEFORE CLAIMING</p><h2 class="display-title light">ĐẶT TIÊU CHÍ.<br><em>THỬ VỚI NGƯỜI THẬT.</em></h2><p class="intro-note">Ngưỡng bên dưới là tiêu chí dự kiến trong tài liệu. Kết quả vòng 1 và vòng 2 đang để trống để nhóm điền từ phiếu quan sát.</p></div>
+      <div class="hypothesis-table-wrap"><table class="hypothesis-table"><thead><tr><th>MÃ</th><th>GIẢ THUYẾT</th><th>CHỈ SỐ</th><th>TIÊU CHÍ DỰ KIẾN</th><th>VÒNG 1</th><th>VÒNG 2</th></tr></thead><tbody>
+        <tr><td>HY1</td><td>Lần đầu xếp lượt không cần hướng dẫn</td><td>Tỷ lệ hoàn thành T2</td><td>≥ 80%</td><td class="blank">[CẦN SỐ THẬT]</td><td class="blank">[CẦN SỐ THẬT]</td></tr>
+        <tr><td>HY2</td><td>Đọc đúng trạng thái máy ngay</td><td>Thời gian T1</td><td>≤ 5 giây</td><td class="blank">[CẦN SỐ THẬT]</td><td class="blank">[CẦN SỐ THẬT]</td></tr>
+        <tr><td>HY3</td><td>Chấp nhận quy ước G phút</td><td>Likert 1–5</td><td>≥ 4,0</td><td class="blank">[CẦN SỐ THẬT]</td><td class="blank">[CẦN SỐ THẬT]</td></tr>
+        <tr><td>HY4</td><td>Bố cục A tốt hơn B</td><td>Tỷ lệ bấm đúng / 30 giây</td><td>A &gt; B</td><td class="blank">[CẦN SỐ THẬT]</td><td class="blank">[CẦN SỐ THẬT]</td></tr>
+      </tbody></table></div>
+      <div class="test-notes-grid"><article><span>TEST LOOP / 01</span><h3>VÒNG 1</h3><p>3–4 người theo kế hoạch · T1 đọc trạng thái · T2 xếp lượt · T3 bắt đầu · T4 báo lấy đồ · T5 báo sự cố.</p><small>GHI LỖI / THỜI GIAN / ĐIỂM DỪNG / LỜI NÓI</small></article><article><span>TEST LOOP / 02</span><h3>VÒNG 2</h3><p>Chỉnh nguyên mẫu theo phát hiện vòng 1; thử lại các giả thuyết và so sánh kết quả, không chỉ ghi lời khen.</p><small>GHI ĐIỀU ĐÃ SỬA / KẾT QUẢ SAU SỬA</small></article></div>
+      <div class="feedback-grid"><div class="feedback-head"><span>FEEDBACK GRID / 4 QUADRANTS</span><p>Ghi phản hồi thật sau từng buổi Test. Các ô hiện là mẫu trống — không phải dữ liệu thực.</p></div><div class="feedback-cells"><label><b>＋ / TÍCH CỰC</b><textarea placeholder="Người dùng thích điều gì?" data-note="positive"></textarea></label><label><b>− / PHÊ BÌNH XÂY DỰNG</b><textarea placeholder="Điểm nào gây khó khăn?" data-note="critique"></textarea></label><label><b>？ / CÂU HỎI</b><textarea placeholder="Người dùng còn thắc mắc gì?" data-note="questions"></textarea></label><label><b>！ / Ý TƯỞNG MỚI</b><textarea placeholder="Ý tưởng nào phát sinh?" data-note="ideas"></textarea></label></div><div class="feedback-actions"><span>Ghi chú tạm trên máy này, không gửi đi đâu.</span><button id="save-feedback" type="button">LƯU GHI CHÚ</button><span id="feedback-status" aria-live="polite"></span></div></div>
+    </section>
+
+    <section class="section-paper impact" id="impact">
+      <div class="section-head"><span>07 / VALUE MODEL</span><span>ΔT / ESTIMATED SAVED TIME</span></div>
+      <div class="impact-grid"><div><p class="micro">TÁC ĐỘNG CẦN ĐO</p><h2 class="display-title">THỜI GIAN<br><em>ĐƯỢC TRẢ LẠI.</em></h2><p class="impact-copy">Tài liệu dùng công thức thời gian tiết kiệm mỗi tuần. Con số mẫu bên cạnh là ví dụ giả định N=30, f=2, t trước=15′, t sau=5′; không được dùng như kết quả đo thực tế.</p><div class="formula">ΔT<sub>tuần</sub> = N × f × (t<sub>trước</sub> − t<sub>sau</sub>)</div></div><div class="calculator"><div class="calc-label"><span>IMPACT CALCULATOR</span><span class="demo-stamp">MINH HỌA / GIẢ ĐỊNH</span></div>
+          <label><span>Số sinh viên / N</span><output id="out-n">30</output><input id="n" type="range" min="1" max="100" value="30"></label>
+          <label><span>Lần giặt / người / tuần / f</span><output id="out-f">2</output><input id="f" type="range" min="1" max="7" value="2"></label>
+          <label><span>Thời gian lãng phí trước / phút</span><output id="out-before">15</output><input id="before" type="range" min="0" max="60" value="15"></label>
+          <label><span>Thời gian sau / phút</span><output id="out-after">5</output><input id="after" type="range" min="0" max="60" value="5"></label>
+          <div class="calc-result"><span>THỜI GIAN TIẾT KIỆM MỖI TUẦN</span><strong id="delta-minutes">600′</strong><b id="delta-hours">10 GIỜ</b></div><p class="calc-disclaimer">Chỉ là phép tính minh họa; thay N, f, t trước và t sau bằng dữ liệu thu thập được.</p>
+        </div></div>
+      <div class="value-triad"><article><b>01</b><h3>NGƯỜI DÙNG</h3><p>Bớt đi lại và chờ; giảm căng thẳng do không rõ lượt.</p></article><article><b>02</b><h3>CHỦ TRỌ</h3><p>Nắm giờ cao điểm và sự cố; có đầu mối thông tin.</p></article><article><b>03</b><h3>CỘNG ĐỒNG</h3><p>Quy ước bàn giao minh bạch có thể giảm xích mích.</p></article></div>
+    </section>
+
+    <section class="resource-band dark-section" id="resources">
+      <div class="section-head light-head"><span>08 / PROJECT RESOURCES</span><span>REPORT · TALK · VIDEO · FIELDWORK</span></div>
+      <div class="resource-grid"><a href="#source-B"><span>B / 12 SLIDES</span><b>8 phút<br>thuyết trình ↗</b><small>Phân thời lượng · lời thoại · slide dự phòng</small></a><a href="#source-C"><span>C / VIDEO 4:05</span><b>8 cảnh<br>kể chuyện ↗</b><small>Storyboard · hình · lời dẫn · checklist xuất MP4</small></a><a href="#source-E"><span>E / FIELD KIT</span><b>PV · Survey<br>Test ↗</b><small>Phỏng vấn · quan sát · 15 câu khảo sát · T1–T5</small></a><a href="#source-F"><span>F / ORAL DEFENSE</span><b>19 câu<br>vấn đáp ↗</b><small>Trả lời ngắn, gắn với việc nhóm thực sự làm</small></a></div>
+    </section>
+
+    <section class="source-section section-paper" id="source">
+      <div class="section-head"><span>09 / ORIGINAL SOURCE READER</span><span>FULL CONTENT / PART 0—G</span></div>
+      <div class="source-heading"><div><p class="micro">KHÔNG RÚT GỌN BẢN NGUỒN</p><h2 class="display-title">MỞ TOÀN BỘ<br><em>HỒ SƠ DỰ ÁN.</em></h2><p>Phần dưới đây là toàn bộ nội dung MD đã được đưa vào website theo từng phần 0, A–G để tiện tra cứu. Nội dung có thẻ giả định / cần số thật được giữ nguyên; không có kết quả khảo sát hay kiểm thử nào được tự điền.</p></div><div class="source-controls"><button id="open-all" type="button">MỞ TẤT CẢ</button><button id="close-all" type="button">ĐÓNG TẤT CẢ</button><a href="source-materials/SKD1111_De3_Bo_noi_dung.md" download>TẢI MD GỐC ↓</a></div></div>
+      <div class="source-panels"><details class="source-panel" id="source-intro" >
+      <summary><span class="source-index">TỔNG QUAN TÀI LIỆU</span><span class="source-summary"># SKD1111 · Đề số 3 — Bộ nội dung bài thi cuối kỳ</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h1>SKD1111 · Đề số 3 — Bộ nội dung bài thi cuối kỳ</h1>
+<p><strong>Học phần:</strong> Kỹ năng đổi mới sáng tạo (SKD1111) · <strong>GV ra đề:</strong> TS. Từ Thảo Hương Giang · <strong>Soạn:</strong> 01–05/12/2026
+<strong>Mục đích:</strong> một file nguồn duy nhất để dựng (1) báo cáo PDF 15–20 trang, (2) slide 8 phút, (3) video 3–5 phút, (4) web trình diễn + prototype.</p>
+<table>
+<thead>
+<tr>
+  <th>Phần</th>
+  <th>Nội dung</th>
+  <th>Dùng để dựng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>0</td>
+  <td>Đọc trước · ma trận điểm · lịch 05→08/12 · ngân sách trang</td>
+  <td>Cả nhóm</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>Văn bản báo cáo theo đúng thứ tự trong báo cáo (Câu 1, Câu 2)</td>
+  <td>Word → PDF</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>12 slide + lời thoại 8 phút</td>
+  <td>PowerPoint / web</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>Kịch bản video (4 phút 05 giây)</td>
+  <td>Quay, dựng</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Đặc tả web trình diễn + prototype &quot;Lượt Giặt&quot;</td>
+  <td>Code</td>
+</tr>
+<tr>
+  <td>E</td>
+  <td>Bộ công cụ thu thập dữ liệu thật</td>
+  <td>Phỏng vấn, khảo sát, kiểm thử</td>
+</tr>
+<tr>
+  <td>F</td>
+  <td>Ôn vấn đáp 5 phút</td>
+  <td>Thuyết trình</td>
+</tr>
+<tr>
+  <td>G</td>
+  <td>Checklist nộp bài · phân công · đối chiếu bài giảng</td>
+  <td>Trưởng nhóm</td>
+</tr>
+</tbody>
+</table>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-0" >
+      <summary><span class="source-index">00 / ĐỌC TRƯỚC</span><span class="source-summary">## PHẦN 0 — ĐỌC TRƯỚC</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN 0 — ĐỌC TRƯỚC</h2>
+<h3>0.1 Ba điều quan trọng</h3>
+<ol>
+<li><strong>Dữ liệu thật là của nhóm.</strong> Đề ghi rõ bài giống nhóm khác hoặc sao chép ý tưởng thì 0 điểm, và vấn đáp 5 phút sẽ hỏi về các kỹ thuật nhóm <em>đã dùng</em>. Vì vậy file này cho khung, câu chữ mẫu và ví dụ; còn số liệu phỏng vấn, khảo sát, kiểm thử thì để trống. Đừng điền số bịa: chỉ cần một câu hỏi &quot;số này đo thế nào?&quot; là lộ.</li>
+<li><strong>Đề tài đề xuất: dịch vụ máy giặt dùng chung tại nhà trọ/ký túc xá sinh viên</strong> (tên giải pháp tạm: <strong>Lượt Giặt</strong>). Lý do: ít nhóm chọn hơn đăng ký học phần / mượn sách / giao đồ ăn; lấy ý kiến người dùng trong 1–2 ngày được; prototype web làm kịp. <em>Nếu đổi đề tài:</em> giữ nguyên Phần 0, Câu 1, khung slide/video và Phần E–G; chỉ viết lại mục 2.1–2.7 và các phần slide/video/web tương ứng.</li>
+<li><strong>Giả thuyết ≠ kết luận.</strong> H1–H6 (mục 2.1) chỉ là điểm xuất phát. Nếu phỏng vấn cho thấy vấn đề lớn nhất là chuyện khác (ví dụ vệ sinh máy), hãy đổi POV theo dữ liệu — đó đúng là tinh thần Design Thinking.</li>
+</ol>
+<h3>0.2 Cách đọc các thẻ</h3>
+<table>
+<thead>
+<tr>
+  <th>Thẻ</th>
+  <th>Nghĩa</th>
+  <th>Việc phải làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td>Dữ liệu nhóm tự thu thập (phỏng vấn, khảo sát, kiểm thử)</td>
+  <td>Điền số / trích lời thật, không để sót</td>
+</tr>
+<tr>
+  <td><code>[GIẢ ĐỊNH]</code></td>
+  <td>Giả thuyết hoặc ví dụ minh họa cách viết</td>
+  <td>Thay bằng kết quả thật, hoặc xóa</td>
+</tr>
+<tr>
+  <td><code>[BG tr.x]</code> hoặc <code>[1, tr.x]</code></td>
+  <td>Trang <strong>in ở chân trang</strong> của Bài giảng (Giang &amp; Ngọc Anh, 2025); trang PDF = số in + 3</td>
+  <td>Đối chiếu; diễn đạt lại, không chép nguyên văn</td>
+</tr>
+<tr>
+  <td><code>&gt; Dùng cho:</code></td>
+  <td>Gợi ý slide/web tương ứng</td>
+  <td>Không đưa vào báo cáo</td>
+</tr>
+</tbody>
+</table>
+<p>Tìm nhanh trong editor: <code>CẦN SỐ THẬT</code> để xem còn bao nhiêu ô trống.</p>
+<h3>0.3 Điều đề chưa rõ — hỏi giảng viên</h3>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Điều chưa rõ</th>
+  <th>Hệ quả</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>&quot;Video thuyết trình&quot; (mục nộp bài) có phải chính là &quot;video giới thiệu sản phẩm 3–5 phút&quot; (mục Prototype)?</td>
+  <td>Nếu khác, cần thêm một video quay buổi trình bày</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Đề ghi &quot;hạn nộp vào ngày thi&quot;, thời gian thực hiện 17/11–07/12/2026 và hạn gắn link bản mềm 08/12/2026 → nhiều khả năng thi 08/12. Cần xác nhận ngày/ca thi</td>
+  <td>Chốt lịch tập và nộp</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Đuôi file slide và video (đề không ghi); số lớp học phần; tên GVHD; số nhóm</td>
+  <td>Điền bìa, đặt tên file</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Tên &quot;Lượt Giặt&quot; là tên tạm. Tìm nhanh ngày 01/12/2026 chưa thấy ứng dụng trùng tên</td>
+  <td>Nhóm tự tìm lại trước khi dùng</td>
+</tr>
+</tbody>
+</table>
+<h3>0.4 Ma trận yêu cầu ↔ điểm</h3>
+<table>
+<thead>
+<tr>
+  <th>Hạng mục theo đề</th>
+  <th style="text-align:right">Điểm</th>
+  <th>Cần có (theo đề)</th>
+  <th>Nằm ở</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Câu 1 (CLO1)</td>
+  <td style="text-align:right">30</td>
+  <td>Nội dung + nguyên tắc của SCAMPER, Mind Map, Brainstorming; phân tích khác biệt mục đích/cách áp dụng; ví dụ minh họa một kỹ thuật</td>
+  <td>A4</td>
+</tr>
+<tr>
+  <td>Câu 2a — Quy trình tư duy thiết kế</td>
+  <td style="text-align:right">50</td>
+  <td>Bối cảnh · Empathize · Define · Ideate · Prototype (video 3–5′ hoặc vật mẫu) · Test · Kết quả &amp; tác động</td>
+  <td>A5, Phần C, D</td>
+</tr>
+<tr>
+  <td>Câu 2b — Thuyết trình &amp; vấn đáp</td>
+  <td style="text-align:right">10</td>
+  <td>Slide, trình bày 8′; trả lời giảng viên 5′</td>
+  <td>Phần B, F</td>
+</tr>
+<tr>
+  <td>Câu 2c — Báo cáo</td>
+  <td style="text-align:right">10</td>
+  <td>15–20 trang (gồm slide 2/trang); đúng cấu trúc; đánh số trang, định dạng thống nhất</td>
+  <td>A1–A7, G</td>
+</tr>
+<tr>
+  <td><strong>Tổng</strong></td>
+  <td style="text-align:right"><strong>100</strong></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mốc theo đề:</strong> làm bài 17/11–07/12/2026 · bản cứng nộp vào ngày thi (2 quyển + 1 phiếu có chữ ký) · gắn link báo cáo PDF + slide ngày 08/12/2026 · gắn link phiếu scan + video chậm nhất 24 giờ sau ca thi · bài giống nhóm khác hoặc sao chép ý tưởng = 0 điểm.</p>
+<h3>0.5 Gợi ý phân bổ công sức cho Câu 2a</h3>
+<p>Đề không chia điểm nhỏ cho 7 mục; bảng dưới chỉ là gợi ý để ưu tiên thời gian, <strong>không phải thang điểm chính thức</strong>.</p>
+<table>
+<thead>
+<tr>
+  <th>Mục (báo cáo)</th>
+  <th style="text-align:right">Công sức gợi ý (/50)</th>
+  <th>Vì sao</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>2.1 Bối cảnh</td>
+  <td style="text-align:right">5</td>
+  <td>Cần đối sánh giải pháp có sẵn, nhưng làm nhanh được</td>
+</tr>
+<tr>
+  <td>2.2 Empathize</td>
+  <td style="text-align:right">10</td>
+  <td>Nền tảng của mọi bước sau; cần dữ liệu thật</td>
+</tr>
+<tr>
+  <td>2.3 Define</td>
+  <td style="text-align:right">6</td>
+  <td>Ngắn nhưng quyết định hướng đi</td>
+</tr>
+<tr>
+  <td>2.4 Ideate</td>
+  <td style="text-align:right">7</td>
+  <td>Phải thể hiện đủ 3 kỹ thuật của Câu 1</td>
+</tr>
+<tr>
+  <td>2.5 Prototype</td>
+  <td style="text-align:right">10</td>
+  <td>Có sản phẩm nhìn thấy được (video/web/vật mẫu)</td>
+</tr>
+<tr>
+  <td>2.6 Test</td>
+  <td style="text-align:right">8</td>
+  <td>Cần số liệu 2 vòng</td>
+</tr>
+<tr>
+  <td>2.7 Kết quả &amp; tác động</td>
+  <td style="text-align:right">4</td>
+  <td>Tổng hợp từ các bước trước</td>
+</tr>
+<tr>
+  <td><strong>Tổng</strong></td>
+  <td style="text-align:right"><strong>50</strong></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h3>0.6 Lịch còn lại: 05/12 → 08/12</h3>
+<p>File này hoàn thành sáng 05/12 nên lịch <strong>nén</strong> vào 4 ngày (đề cho làm từ 17/11). Bước nào nhóm đã làm thì bỏ bước đó. <strong>Không bỏ Test</strong>: giảm số người mỗi vòng (3 người), không bỏ vòng. Việc không cần dữ liệu — bìa, Câu 1, lời mở đầu, khung báo cáo — giao một người làm ngay, song song với thu thập dữ liệu.</p>
+<table>
+<thead>
+<tr>
+  <th>Ngày</th>
+  <th>Việc chính</th>
+  <th>Xong khi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>T7 05/12 (sáng)</td>
+  <td>Chốt đề tài; phân công (G4); gửi khảo sát (E5) cho ≥ 15 người; đặt lịch phỏng vấn; N1 viết Câu 1 + lời mở đầu</td>
+  <td>Form đã gửi; ≥ 4 lịch phỏng vấn; Câu 1 bản nháp</td>
+</tr>
+<tr>
+  <td>T7 05/12 (chiều–tối)</td>
+  <td><strong>Empathize:</strong> phỏng vấn 6–8 sinh viên + 1 chủ trọ (mỗi người 1–2 cuộc); quan sát 1 buổi cao điểm; thu khảo sát. Tối: <strong>Define</strong> (affinity, 5W1H, 5 Whys, POV, HMW)</td>
+  <td>Ghi chú phỏng vấn; phiếu quan sát; ≥ 30 phản hồi (tối thiểu 20); POV + HMW</td>
+</tr>
+<tr>
+  <td>CN 06/12</td>
+  <td><strong>Ideate</strong> (Brainstorming → Mind Map → SCAMPER → chấm điểm); <strong>Prototype</strong> v0 giấy → v1 web; tối: <strong>Test vòng 1</strong> (3–4 người)</td>
+  <td>Ý tưởng được chọn + bảng điểm; bản mẫu v1; phiếu quan sát và lưới phản hồi vòng 1</td>
+</tr>
+<tr>
+  <td>T2 07/12</td>
+  <td>Sửa → v2; <strong>Test vòng 2</strong> (3–4 người) + A/B mini; quay và dựng video; viết báo cáo (Phần A), hoàn thiện slide; tập nói bấm giờ ≥ 2 lần; chốt PDF trước 15:00 để kịp in 2 quyển; ký phiếu; đặt tên file</td>
+  <td>Bộ nộp hoàn chỉnh (G1–G2)</td>
+</tr>
+<tr>
+  <td>T3 08/12 (dự kiến)</td>
+  <td>Nộp bản cứng; gắn link báo cáo PDF + slide; <strong>sau ca thi</strong> gắn link phiếu scan + video (chậm nhất 24 giờ)</td>
+  <td>Có xác nhận đã nộp</td>
+</tr>
+</tbody>
+</table>
+<h3>0.7 Ngân sách trang báo cáo</h3>
+<p>Đề: 15–20 trang, <strong>đã gồm slide trình bày 2 slide/trang</strong>. Với 12 slide, phần slide chiếm 6 trang; bìa và mục lục 2 trang; phần chữ (Lời mở đầu → Tài liệu tham khảo) còn <strong>tối đa 12 trang</strong>.</p>
+<p><strong>Số đo thật (05/12/2026).</strong> Phần A được dựng thành Word rồi xuất PDF: A4, lề trái 3 cm, các lề khác 2 cm, Times New Roman 13, giãn dòng 1,3, bảng 11 pt, mỗi sơ đồ Mermaid tính cao 6 cm, chưa có ảnh thật. Dán vào Word thật có thể lệch ± 0,5 trang nên <strong>luôn xuất PDF và đếm lại</strong>.</p>
+<table>
+<thead>
+<tr>
+  <th>Mục</th>
+  <th style="text-align:right">Trang chữ đo được</th>
+  <th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Bìa</td>
+  <td style="text-align:right">1</td>
+  <td>Theo mẫu của đề</td>
+</tr>
+<tr>
+  <td>Mục lục</td>
+  <td style="text-align:right">1</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Lời mở đầu</td>
+  <td style="text-align:right">0,34</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Câu 1 (1.1–1.5)</td>
+  <td style="text-align:right">2,52</td>
+  <td>2 bảng + 1 sơ đồ</td>
+</tr>
+<tr>
+  <td>2.1 Bối cảnh (kèm tiêu đề Câu 2)</td>
+  <td style="text-align:right">1,26</td>
+  <td></td>
+</tr>
+<tr>
+  <td>2.2 Empathize</td>
+  <td style="text-align:right">1,42</td>
+  <td>gồm sơ đồ hành trình</td>
+</tr>
+<tr>
+  <td>2.3 Define</td>
+  <td style="text-align:right">1,19</td>
+  <td></td>
+</tr>
+<tr>
+  <td>2.4 Ideate</td>
+  <td style="text-align:right">1,34</td>
+  <td></td>
+</tr>
+<tr>
+  <td>2.5 Prototype</td>
+  <td style="text-align:right">1,05</td>
+  <td>gồm lưu đồ; chưa có ảnh chụp màn hình</td>
+</tr>
+<tr>
+  <td>2.6 Test</td>
+  <td style="text-align:right">1,00</td>
+  <td></td>
+</tr>
+<tr>
+  <td>2.7 Kết quả &amp; tác động</td>
+  <td style="text-align:right">0,71</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Kết luận</td>
+  <td style="text-align:right">0,24</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Tài liệu tham khảo</td>
+  <td style="text-align:right">0,83</td>
+  <td>13 nguồn</td>
+</tr>
+<tr>
+  <td>Slide (12 slide ÷ 2)</td>
+  <td style="text-align:right">6</td>
+  <td>Theo đề</td>
+</tr>
+<tr>
+  <td><strong>Tổng</strong></td>
+  <td style="text-align:right"><strong>≈ 20</strong></td>
+  <td>Phần chữ 11,9 trang → 12 trang in: <strong>gần như không còn dư</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th>Cấu hình (chọn một lần, dùng thống nhất)</th>
+  <th style="text-align:right">Phần chữ</th>
+  <th style="text-align:right">Tổng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TNR 13, giãn dòng 1,3 (như bảng trên)</td>
+  <td style="text-align:right">11,9 → 12 trang</td>
+  <td style="text-align:right">20</td>
+</tr>
+<tr>
+  <td>TNR 13, giãn dòng 1,15</td>
+  <td style="text-align:right">11,3 → 12 trang</td>
+  <td style="text-align:right">20</td>
+</tr>
+<tr>
+  <td>TNR 12, giãn dòng 1,3</td>
+  <td style="text-align:right">10,8 → 11 trang</td>
+  <td style="text-align:right">19</td>
+</tr>
+<tr>
+  <td>TNR 12, giãn dòng 1,15</td>
+  <td style="text-align:right">10,2 → 11 trang</td>
+  <td style="text-align:right">19</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dự phòng.</strong> Ảnh thật (sơ đồ vẽ tay, ảnh chụp màn hình, ảnh lúc thử nghiệm) thường thêm 0,3–0,6 trang <code>[ước lượng]</code>. Đề không quy định cỡ chữ (chỉ cần rõ ràng, thống nhất), nên <strong>nên chọn TNR 12 ngay từ đầu</strong> để có dư ~1 trang. Nếu vẫn vượt 20 trang, cắt theo thứ tự: (1) bỏ sơ đồ hành trình ở 2.2, giữ dòng &quot;Điểm nghẽn → cơ hội&quot; (đo được −0,2 trang); (2) giãn dòng 1,15 (đo được −0,6 trang chữ); (3) đưa bảng SCAMPER ở 2.4 sang slide, chỉ giữ 2–3 dòng ví dụ; (4) rút bảng giải pháp hiện có ở 2.1 còn 2 dòng; (5) gộp slide thành 10 (5 trang, tiết kiệm 1 trang; phải sửa lại Phần B).</p>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-A" >
+      <summary><span class="source-index">A / VĂN BẢN BÁO CÁO</span><span class="source-summary">## PHẦN A — VĂN BẢN BÁO CÁO</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN A — VĂN BẢN BÁO CÁO</h2>
+<p>Thứ tự dưới đây trùng cấu trúc đề yêu cầu: Bìa → Mục lục → Lời mở đầu → Nội dung (Câu 1, Câu 2) → Kết luận → Tài liệu tham khảo → Slide. Văn bản thường có thể dán vào Word rồi sửa theo dữ liệu thật; các dòng <code>&gt; Dùng cho:</code> không đưa vào báo cáo.</p>
+<h3>A1. Trang bìa (theo mẫu của đề)</h3>
+<pre><code class="language-text">HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG
+VIỆN KINH TẾ BƯU ĐIỆN
+BỘ MÔN PHÁT TRIỂN KỸ NĂNG
+[logo PTIT]
+
+BÀI THI CUỐI KỲ
+HỌC PHẦN: KỸ NĂNG ĐỔI MỚI SÁNG TẠO
+Sản phẩm/dịch vụ: Dịch vụ máy giặt dùng chung tại nhà trọ/ký túc xá sinh viên — giải pháp &quot;Lượt Giặt&quot;
+
+Giảng viên hướng dẫn: [điền]
+Lớp học phần: SKD1111 - [số lớp]
+Nhóm thực hiện: [số nhóm]
+Danh sách thành viên:
+- [Họ và tên] - [Mã sinh viên]
+- (mẫu của đề có 5 dòng thành viên)
+
+HÀ NỘI, THÁNG 12/2026
+</code></pre>
+<h3>A2. Mục lục (dùng để đặt Heading trong Word)</h3>
+<pre><code class="language-text">LỜI MỞ ĐẦU
+CÂU 1. BA KỸ THUẬT PHÁT TRIỂN Ý TƯỞNG SÁNG TẠO
+  1.1 SCAMPER
+  1.2 Sơ đồ tư duy (Mind Map)
+  1.3 Brainstorming
+  1.4 So sánh mục đích và cách áp dụng
+  1.5 Ví dụ minh họa
+CÂU 2. CẢI TIẾN DỊCH VỤ MÁY GIẶT DÙNG CHUNG BẰNG DESIGN THINKING
+  2.1 Phân tích bối cảnh dự án
+  2.2 Thấu cảm người dùng (Empathize)
+  2.3 Xác định vấn đề (Define)
+  2.4 Phát triển ý tưởng (Ideate)
+  2.5 Thiết kế nguyên mẫu (Prototype)
+  2.6 Kiểm thử và điều chỉnh (Test)
+  2.7 Kết quả và tác động của dự án
+KẾT LUẬN
+TÀI LIỆU THAM KHẢO
+SLIDE TRÌNH BÀY
+</code></pre>
+<h3>A3. Lời mở đầu</h3>
+<p>Đổi mới sáng tạo không dừng ở việc nghĩ ra ý tưởng mới mà là biến ý tưởng thành giá trị thực cho người dùng và xã hội [1, tr.3]. Sinh viên cần hai năng lực: phát triển ý tưởng bằng các kỹ thuật có phương pháp, và giải quyết vấn đề xuất phát từ con người bằng tư duy thiết kế (Design Thinking).</p>
+<p>Báo cáo gồm hai phần. <strong>Câu 1</strong> trình bày nội dung, nguyên tắc của SCAMPER, Sơ đồ tư duy (Mind Map) và Brainstorming, so sánh mục đích – cách áp dụng, kèm ví dụ. <strong>Câu 2</strong> vận dụng năm bước Empathize – Define – Ideate – Prototype – Test để cải tiến dịch vụ máy giặt dùng chung tại nhà trọ/ký túc xá; ba kỹ thuật ở Câu 1 được dùng ngay ở bước Ideate nên hai câu nối thành một mạch. Nhóm cảm ơn các bạn sinh viên và chủ nhà trọ đã tham gia phỏng vấn, khảo sát, thử nghiệm <code>[CẦN SỐ THẬT: tổng số người]</code>.</p>
+<h3>A4. CÂU 1 (CLO1) — Ba kỹ thuật phát triển ý tưởng sáng tạo</h3>
+<h4>1.1 SCAMPER</h4>
+<p>SCAMPER là công cụ giúp <em>đặt câu hỏi khác biệt về một sản phẩm, dịch vụ, quy trình hoặc ý tưởng đã có</em> để khám phá hướng đổi mới tiềm năng. Kỹ thuật dựa trên ý tưởng của Alex F. Osborn (1953) — cha đẻ của Brainstorming — và được Bob Eberle (1971) hệ thống hóa thành công cụ có cấu trúc [1, tr.15; 2]. Tên gọi là viết tắt của bảy thao tác:</p>
+<table>
+<thead>
+<tr>
+  <th>Chữ</th>
+  <th>Thao tác</th>
+  <th>Câu hỏi gợi mở</th>
+  <th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S</td>
+  <td>Substitute — Thay thế</td>
+  <td>Thay được thành phần, vật liệu, người hay quy trình nào?</td>
+  <td>Ống hút nhựa → ống hút tre, giấy</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>Combine — Kết hợp</td>
+  <td>Kết hợp những yếu tố nào để tạo giá trị mới?</td>
+  <td>Điện thoại + máy ảnh → smartphone</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>Adapt — Thích ứng</td>
+  <td>Giải pháp ở lĩnh vực khác nào áp dụng được?</td>
+  <td>Mô hình đặt xe trực tuyến → giao hàng</td>
+</tr>
+<tr>
+  <td>M</td>
+  <td>Modify — Điều chỉnh</td>
+  <td>Phóng to, thu nhỏ, đổi hình dạng, thêm tính năng?</td>
+  <td>Màn hình điện thoại lớn hơn để giải trí</td>
+</tr>
+<tr>
+  <td>P</td>
+  <td>Put to other uses — Sử dụng cho mục đích khác</td>
+  <td>Dùng ở lĩnh vực hay đối tượng khác được không?</td>
+  <td>Container → quán cà phê di động</td>
+</tr>
+<tr>
+  <td>E</td>
+  <td>Eliminate — Loại bỏ</td>
+  <td>Bỏ yếu tố nào mà vẫn chạy được?</td>
+  <td>Bỏ bàn phím vật lý khỏi điện thoại</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>Rearrange — Sắp xếp lại</td>
+  <td>Đảo thứ tự hay cách làm thế nào?</td>
+  <td>Bán online trước khi mở cửa hàng</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nguyên tắc thực hiện.</strong> Theo bài giảng: đặt câu hỏi khác biệt về đối tượng hiện có theo bảy hướng S–C–A–M–P–E–R; áp dụng được cho sản phẩm, quy trình, hệ thống, dịch vụ, mô hình kinh doanh; hữu ích nhất ở giai đoạn Ideate [1, tr.15]. Nhóm làm theo bốn bước: chọn một đối tượng cụ thể → đi lần lượt S→R, mỗi thao tác đặt nhiều câu hỏi &quot;nếu…?&quot; → ghi mọi câu trả lời, chưa đánh giá → lọc ý theo tiêu chí.</p>
+<h4>1.2 Sơ đồ tư duy (Mind Map)</h4>
+<p>Sơ đồ tư duy do Tony Buzan phát triển từ thập niên 1960 và phổ biến qua chương trình <em>Use Your Head</em> của BBC (1974) [1, tr.17; 3]. Thay cho ghi chú tuyến tính, thông tin được biểu diễn đa chiều: chủ đề ở trung tâm, các nhánh tỏa ra, nối bằng từ khóa, hình ảnh và màu sắc. Theo bài giảng, cách này giúp não bộ dễ tiếp nhận, ghi nhớ, kết nối ý và kích hoạt đồng thời hai bán cầu não, từ đó tăng cường phân tích logic, tư duy hình tượng, trí nhớ và sáng tạo [1, tr.17].</p>
+<p><strong>Nguyên tắc (Buzan).</strong> Một sơ đồ đúng chuẩn có sáu yếu tố: (1) hình ảnh/chủ đề trung tâm nổi bật; (2) nhánh chính cho các ý lớn; (3) nhánh phụ mở rộng chi tiết; (4) màu sắc để phân nhóm; (5) từ khóa ngắn thay cho câu dài; (6) biểu tượng, hình minh họa để gợi nhớ [1, tr.18]. Ứng dụng điển hình: ghi chú, ôn tập, phân chia nhiệm vụ trong dự án nhóm.</p>
+<h4>1.3 Brainstorming</h4>
+<p>Brainstorming (động não) do Alex Osborn giới thiệu từ thập niên 1940: mọi người đưa ra càng nhiều ý tưởng càng tốt trong thời gian ngắn mà không bị phán xét [1, tr.18–19]. Lợi ích: khơi mở sáng tạo, tăng đồng thuận và gắn kết nhóm. Bốn phương thức phổ biến: danh nghĩa nhóm (viết ẩn danh rồi bỏ phiếu), truyền đuốc, bản đồ ý tưởng và brainstorming cá nhân.</p>
+<p><strong>Nguyên tắc.</strong> Nhóm lý tưởng 5–7 người; ai cũng có quyền và nghĩa vụ đóng góp; không chỉ trích hay bác bỏ; ưu tiên số lượng; chào đón ý tưởng lạ; xây trên ý tưởng của người khác; ghi lại tất cả; chỉ khi cạn ý mới đánh giá ưu/nhược điểm, tính khả thi và khả năng áp dụng [1, tr.19]. Cốt lõi: <strong>tách giai đoạn sinh ý tưởng khỏi giai đoạn đánh giá</strong>.</p>
+<h4>1.4 So sánh mục đích và cách áp dụng</h4>
+<table>
+<thead>
+<tr>
+  <th>Tiêu chí</th>
+  <th>SCAMPER</th>
+  <th>Mind Map</th>
+  <th>Brainstorming</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Mục đích; câu hỏi trả lời</td>
+  <td>Khai thác và cải tiến cái đã có — &quot;Thay đổi thứ này thế nào cho tốt hơn?&quot;</td>
+  <td>Hệ thống hóa và mở rộng ý tưởng — &quot;Các ý liên hệ ra sao, còn thiếu nhánh nào?&quot;</td>
+  <td>Kích hoạt và kết nối ý tưởng của nhóm — &quot;Còn có thể làm gì nữa?&quot;</td>
+</tr>
+<tr>
+  <td>Điểm xuất phát</td>
+  <td>Một đối tượng đã tồn tại (sản phẩm, dịch vụ, quy trình)</td>
+  <td>Một chủ đề trung tâm</td>
+  <td>Một vấn đề hoặc câu hỏi mở</td>
+</tr>
+<tr>
+  <td>Cách thức → đầu ra</td>
+  <td>Đi qua 7 nhóm câu hỏi → danh sách phương án cải tiến theo thao tác</td>
+  <td>Vẽ nhánh phân cấp bằng từ khóa, màu, hình → sơ đồ toàn cảnh</td>
+  <td>Nói/viết tự do, hoãn phán xét → kho ý tưởng số lượng lớn, chưa lọc</td>
+</tr>
+<tr>
+  <td>Quy mô; vị trí trong Design Thinking</td>
+  <td>Cá nhân hoặc nhóm; Ideate — đào sâu, biến đổi một ý</td>
+  <td>Cá nhân hoặc nhóm; mọi bước — tổng hợp dữ liệu, gom nhóm ý, phân công</td>
+  <td>Nhóm 5–7 (có thể cá nhân); Ideate — mở rộng số lượng</td>
+</tr>
+<tr>
+  <td>Điểm mạnh / lưu ý</td>
+  <td>Có khung nên dễ bắt đầu; dễ bị &quot;neo&quot; vào cái hiện có</td>
+  <td>Thấy toàn cảnh, nhớ lâu; dễ rối nếu quá nhiều nhánh, không tự sinh ý mới</td>
+  <td>Nhanh, nhiều ý, tăng đồng thuận; cần người điều phối và bước lọc sau</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quan hệ bổ trợ.</strong> Ba kỹ thuật không loại trừ nhau mà đi nối tiếp: Brainstorming mở rộng <em>số lượng</em>, Mind Map gom nhóm và tạo <em>cấu trúc</em>, SCAMPER đào sâu <em>chất lượng</em> từng ý, rồi bảng tính điểm giúp hội tụ [1, tr.49–51]. Nhóm dùng đúng chuỗi này ở mục 2.4.</p>
+<h4>1.5 Ví dụ minh họa: Mind Map để ôn thi học phần Cơ sở dữ liệu</h4>
+<p><strong>Tình huống.</strong> Trước kỳ thi, sinh viên phải ôn học phần <em>Cơ sở dữ liệu</em> với tài liệu rải ở nhiều chương; ghi chú tuyến tính khó cho thấy mối liên hệ giữa các phần (phụ thuộc hàm ↔ chuẩn hóa ↔ thiết kế bảng).</p>
+<p><strong>Cách làm (theo nguyên tắc Buzan).</strong> Đặt &quot;Cơ sở dữ liệu&quot; ở trung tâm kèm biểu tượng; vẽ 5 nhánh chính, mỗi chương một màu; nhánh phụ chỉ ghi từ khóa (khóa chính, khóa ngoại, 1NF–BCNF, ACID…) kèm biểu tượng gợi nhớ; nối các nhánh có liên hệ (Chuẩn hóa → thiết kế bảng); cuối cùng che từng nhánh để tự kiểm tra, nhánh nào trống thì quay lại giáo trình.</p>
+<pre><code class="language-mermaid">mindmap
+  root((Cơ sở dữ liệu))
+    Mô hình hóa
+      Mô hình ER
+      Chuyển ER sang quan hệ
+    Mô hình quan hệ
+      Khóa chính và khóa ngoại
+      Ràng buộc toàn vẹn
+    SQL
+      DDL
+      DML
+      Truy vấn nhiều bảng
+    Chuẩn hóa
+      Phụ thuộc hàm
+      1NF 2NF 3NF BCNF
+    Giao dịch
+      ACID
+      Khóa và đồng thời
+</code></pre>
+<p><strong>Giá trị.</strong> Cả học phần gom vào một trang; chỗ trống trên sơ đồ lộ ngay phần chưa nắm; việc vẽ buộc người học tự diễn đạt bằng từ khóa — đúng mục tiêu &quot;hệ thống hóa và mở rộng&quot; của kỹ thuật này [1, tr.17–18]. <em>Nên thay ví dụ bằng học phần mà chính nhóm đã ôn bằng Mind Map và chèn ảnh sơ đồ thật — vấn đáp sẽ hỏi lại từng nhánh.</em></p>
+<blockquote>
+<p>Dùng cho: Slide 3 (bảng so sánh rút gọn) · Web #quy-trinh (thẻ &quot;3 kỹ thuật&quot;) · Câu hỏi vấn đáp F2.</p>
+</blockquote>
+<h3>A5. CÂU 2 (CLO2) — Cải tiến dịch vụ máy giặt dùng chung tại nhà trọ/ký túc xá bằng Design Thinking</h3>
+<p>Nhóm áp dụng quy trình năm bước của Stanford d.school: Empathize – Define – Ideate – Prototype – Test, lặp lại khi dữ liệu mới đòi hỏi [1, tr.30; 5].</p>
+<h4>2.1 Phân tích bối cảnh dự án</h4>
+<p><strong>Dịch vụ được cải tiến.</strong> Là cách sinh viên dùng chung máy giặt ở nhà trọ/ký túc xá: vài máy phục vụ nhiều phòng, ai đến trước dùng trước, xếp lượt bằng nhắn tin nhóm hoặc tự nhìn máy trống <code>[GIẢ ĐỊNH — xác nhận bằng khảo sát]</code>. Phạm vi: sinh viên thuê trọ/ở KTX tại <code>[khu vực]</code> (<code>[CẦN SỐ THẬT: số phòng/máy]</code>), ngân sách gần 0 đồng, không can thiệp phần cứng máy giặt. Bên liên quan: sinh viên (người dùng chính), chủ trọ/BQL KTX (sở hữu, vận hành), thợ sửa máy, cư dân khác.</p>
+<p><strong>Giả thuyết cần kiểm chứng ở 2.2</strong> <code>[GIẢ ĐỊNH]</code>: <strong>H1</strong> không biết máy bận hay trống nên đi lại vô ích; <strong>H2</strong> quên giờ xong, đồ nằm trong máy chiếm chỗ; <strong>H3</strong> xếp lượt bằng nhắn tin/miệng nên nhầm, xích mích; <strong>H4</strong> nhu cầu dồn vào giờ cao điểm; <strong>H5</strong> máy hỏng/bẩn không có đầu mối báo; <strong>H6</strong> ngại nhắc người khác lấy đồ.</p>
+<p><strong>Giải pháp hiện có và khoảng trống:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Nhóm giải pháp</th>
+  <th>Tính năng theo từng nguồn</th>
+  <th>Hạn chế với nhà trọ Việt Nam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Hệ thống phòng giặt của trường đại học</td>
+  <td>Washlava 4thID (UNC) [6]: đặt trước máy 15 phút, báo máy hỏng, đèn LED trạng thái. CSC GO (Minnesota) [7]: xem máy trống từ xa, báo khi giặt/sấy xong. WashAlert (Penn State, 2016) [8]: email/tin nhắn khi giặt xong, xem thời gian còn lại</td>
+  <td>Gắn với máy và hệ thống do trường/nhà cung cấp đầu tư; nhà trọ thường chỉ có máy thường <code>[GIẢ ĐỊNH]</code></td>
+</tr>
+<tr>
+  <td>Nguyên mẫu và ứng dụng mới</td>
+  <td>Laundr (đồ án HCI, ĐH Washington) [9]: cảm biến máy + thiết bị theo dõi đồ + app, có kiểm thử người dùng. Çamaşırhanem (2025) [10]: QR hiển thị trạng thái, hàng chờ ảo, báo khi đến lượt, miễn phí</td>
+  <td>Laundr cần phần cứng, dừng ở nguyên mẫu. Çamaşırhanem chưa thấy bản tiếng Việt hay triển khai tại Việt Nam — <strong>gần nhất</strong> với ý tưởng của nhóm</td>
+</tr>
+<tr>
+  <td>Ứng dụng cho cư dân, chủ nhà</td>
+  <td>Doma [11]: kết nối cư dân với ban quản lý, có đăng ký tiện ích chung. Nhatro24h [12]: tìm trọ, thuê phòng</td>
+  <td>Nghiêng về quản lý, thuê phòng; chưa thấy trạng thái hay hàng chờ máy giặt</td>
+</tr>
+<tr>
+  <td>Hiện trạng <code>[GIẢ ĐỊNH]</code></td>
+  <td>Nhóm chat + tự thỏa thuận: nhắn hỏi &quot;ai đang dùng máy?&quot;</td>
+  <td>Tin trôi, không có giờ dự kiến, dễ xích mích</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nhận xét.</strong> Các hệ thống mạnh dựa vào máy kết nối hoặc nền tảng riêng của trường/nhà cung cấp, khó áp dụng cho nhà trọ; một số đánh giá người dùng ứng dụng thương mại nêu lỗi hiển thị trạng thái và thông báo chậm [13], tức phụ thuộc phần cứng kéo theo rủi ro tin cậy. Trong phạm vi tìm kiếm của nhóm (01/12/2026) chưa thấy giải pháp tiếng Việt, miễn phí, không phần cứng, không cần cài app cho nhà trọ <code>[nhóm lặp lại tìm kiếm và ghi từ khóa]</code>. → <em>Khoảng trống:</em> giải pháp nhẹ, người dùng tự khai báo, kèm quy ước ứng xử. <em>Khác Çamaşırhanem (gần nhất):</em> có quy ước bàn giao (nhắc nhẹ + rổ chờ), nhắc bằng công cụ sẵn có trên điện thoại, dựa trên dữ liệu thấu cảm riêng của nhóm, có góc nhìn chủ trọ.</p>
+<p><strong>Loại hình đổi mới.</strong> Theo phân loại OECD (2005) trong bài giảng: đổi mới <em>sản phẩm</em> (dịch vụ mới hoặc được cải tiến) kèm đổi mới <em>quy trình</em> (cách xếp lượt, bàn giao); theo mức độ là <em>gia tăng</em>; theo phạm vi tác động là <em>cục bộ</em> — chỉ ảnh hưởng một khu trọ [1, tr.4–5; 4].</p>
+<blockquote>
+<p>Dùng cho: Slide 2 · Web #boi-canh (accordion bảng đối sánh).</p>
+</blockquote>
+<h4>2.2 Thấu cảm người dùng (Empathize)</h4>
+<p>Nhóm dùng các kỹ thuật thấu cảm của bài giảng [1, tr.32–40]: phỏng vấn bán cấu trúc (≤ 3 người phỏng vấn/cuộc) với 6–8 sinh viên ở trọ/KTX dùng máy chung và 1–2 chủ trọ/BQL <code>[CẦN SỐ THẬT: số thực tế]</code>; quan sát công khai khu giặt giờ cao điểm, 2 buổi × 60 phút <code>[CẦN SỐ THẬT]</code>; khảo sát trực tuyến, mục tiêu ≥ 30 phản hồi <code>[CẦN SỐ THẬT]</code>. Kết quả được tổng hợp thành chân dung người dùng, bản đồ thấu cảm và bản đồ hành trình.</p>
+<p><strong>Đạo đức nghiên cứu.</strong> Xin phép trước khi phỏng vấn và quan sát; không chụp người và đồ cá nhân; ẩn danh (SV1, SV2…); chỉ ghi âm khi được đồng ý [1, tr.37–39].</p>
+<p><strong>Phát hiện chính (insight):</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Mã</th>
+  <th>Phát hiện <code>[GIẢ ĐỊNH — thay bằng tổng hợp thật]</code></th>
+  <th>Bằng chứng</th>
+  <th>Liên quan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>I1</td>
+  <td>Sinh viên mất thời gian đi lại và chờ vì không biết trạng thái máy</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/y người; trung bình z lần/tuần; trích lời SV#</td>
+  <td>H1, H4</td>
+</tr>
+<tr>
+  <td>I2</td>
+  <td>Đồ bị bỏ quên trong máy gây căng thẳng nhưng ai cũng ngại nhắc</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/y người; trích lời SV#</td>
+  <td>H2, H6</td>
+</tr>
+<tr>
+  <td>I3</td>
+  <td>Xếp lượt bằng tin nhắn dễ nhầm, phụ thuộc &quot;ai đến trước&quot;</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/y người; tình huống quan sát được</td>
+  <td>H3</td>
+</tr>
+<tr>
+  <td>I4</td>
+  <td>Chủ trọ không có dữ liệu giờ cao điểm/sự cố; chỉ chấp nhận chi phí gần 0</td>
+  <td><code>[CẦN SỐ THẬT]</code> trích lời chủ trọ</td>
+  <td>H5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Chân dung người dùng</strong> (khung 4 phần [1, tr.34]):</p>
+<table>
+<thead>
+<tr>
+  <th>Phần</th>
+  <th>Nội dung <code>[GIẢ ĐỊNH — thay bằng tổng hợp thật]</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Khách hàng là ai?</td>
+  <td>&quot;Minh&quot;, 19 tuổi, sinh viên năm nhất CNTT; ở trọ chung 4 người, tầng 3; một máy giặt ở sân thượng cho khoảng 18 phòng</td>
+</tr>
+<tr>
+  <td>Nỗi đau, khó chịu</td>
+  <td>Lên sân thượng thấy máy bận; không biết bao giờ xong; ngại nhắc người khác; mất thời gian giữa giờ học và ôn thi</td>
+</tr>
+<tr>
+  <td>Hành động quan sát được</td>
+  <td>Nhắn nhóm Zalo &quot;máy giặt ai đang dùng?&quot;; chạy lên xuống kiểm tra; để giỏ đồ chờ trước máy; giặt đêm muộn cho vắng người</td>
+</tr>
+<tr>
+  <td>Mục tiêu</td>
+  <td>Giặt xong trong tối nay mà không mất cả buổi; không phải nhờ vả hay cãi nhau với hàng xóm</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bản đồ thấu cảm</strong> [1, tr.35] <code>[GIẢ ĐỊNH]</code>:</p>
+<table>
+<thead>
+<tr>
+  <th>Nghĩ &amp; cảm thấy</th>
+  <th>Nghe</th>
+  <th>Nói &amp; làm</th>
+  <th>Thấy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&quot;Mất thời gian quá&quot;; ngại nói người khác; lo đồ bị động vào</td>
+  <td>Bạn bảo &quot;tối muộn mới vắng&quot;; chủ trọ nhắc &quot;dùng xong lấy đồ ra&quot;; tin nhóm chat trôi nhanh</td>
+  <td>Nhắn nhóm hỏi lượt; giành giờ vắng; đứng canh máy</td>
+  <td>Máy chạy không biết còn bao lâu; giỏ đồ ướt chờ sẵn; không có bảng quy ước</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hành trình trải nghiệm hiện tại</strong> [1, tr.39–40] (điểm cảm xúc 1–5 là <code>[GIẢ ĐỊNH]</code>, thay bằng trung bình từ phỏng vấn):</p>
+<pre><code class="language-mermaid">journey
+    title Hành trình giặt chung hiện tại (giả định)
+    section Chuẩn bị
+      Gom đồ và mang lên khu giặt: 3: Sinh viên
+    section Chờ máy
+      Thấy máy đang bận: 1: Sinh viên
+      Nhắn nhóm hỏi ai đang dùng: 2: Sinh viên
+    section Giặt
+      Về phòng và canh giờ: 3: Sinh viên
+    section Lấy đồ
+      Quên giờ và lên muộn: 2: Sinh viên
+      Người sau phải nhắc hoặc tự lấy đồ: 1: Sinh viên, Hàng xóm
+</code></pre>
+<p><em>Điểm nghẽn → cơ hội:</em> không thấy trạng thái từ xa → xem trạng thái bằng QR/đường dẫn; không rõ lượt → hàng chờ minh bạch; đồ bị bỏ quên → nhắc đúng lúc kèm quy ước bàn giao.</p>
+<blockquote>
+<p>Dùng cho: Slide 4 · Web #quy-trinh (tab Empathize).</p>
+</blockquote>
+<h4>2.3 Xác định vấn đề (Define)</h4>
+<p>Nhóm dán toàn bộ ghi chú lên bảng, gom theo mẫu lặp lại (affinity), rồi phân tích bằng 5W1H, 5 Whys và sơ đồ xương cá [1, tr.42–47].</p>
+<p><strong>5W1H</strong> [1, tr.44] <code>[GIẢ ĐỊNH]</code>: <em>Who</em> — sinh viên ở trọ/KTX dùng máy chung (chủ trọ là bên liên quan); <em>What</em> — chờ và đi lại vô ích, đồ bỏ quên trong máy, xếp lượt mơ hồ; <em>Why</em> — thiếu kênh trạng thái chung và quy ước bàn giao; <em>Where</em> — khu giặt và nhóm chat; <em>When</em> — tối ngày học, cuối tuần; <em>How</em> — đến xem → nhắn hỏi → chờ → quên giờ → người sau tự xử lý.</p>
+<p><strong>5 Whys</strong> (hiện tượng: lên khu giặt nhưng máy bận hoặc còn đồ người khác): (1) không biết trạng thái máy trước khi lên → (2) trạng thái chỉ thấy khi đứng trước máy → (3) máy không báo gì, tin nhóm chat trôi → (4) cập nhật tốn công, không ai chịu trách nhiệm → (5) chủ trọ không đầu tư, giải pháp có sẵn đòi phần cứng hoặc cài app. <strong>Nguyên nhân gốc:</strong> thiếu cách chia sẻ trạng thái và lượt với chi phí thấp, kèm quy ước ứng xử chung.</p>
+<p><strong>Sơ đồ xương cá</strong> (vấn đề: <em>chờ lâu, đi lại vô ích và xích mích khi dùng máy giặt chung</em>):</p>
+<table>
+<thead>
+<tr>
+  <th>Nhóm</th>
+  <th>Nguyên nhân</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Con người</td>
+  <td>Quên giờ; ngại nhắc; giặt dồn giờ cao điểm</td>
+</tr>
+<tr>
+  <td>Quy trình</td>
+  <td>Không có thứ tự lượt; không có thời gian ân hạn; báo hỏng không có đầu mối</td>
+</tr>
+<tr>
+  <td>Công nghệ</td>
+  <td>Máy không báo trạng thái; nhóm chat tin trôi; app có sẵn cần phần cứng hoặc cài đặt</td>
+</tr>
+<tr>
+  <td>Môi trường</td>
+  <td>Khu giặt xa phòng; 1–2 máy cho nhiều phòng; không có chỗ để đồ chờ</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Phản biện bằng bảng kiểm</strong> [1, tr.46] (dựa trên quan sát thực tế? phổ biến hay ngoại lệ? có bằng chứng mâu thuẫn? nếu giả định sai thì hỏng ở đâu?) cho ba giả định: (a) <em>&quot;Sinh viên sẵn lòng quét QR?&quot;</em> → khảo sát, nhiệm vụ T1–T2; sai thì chuyển sang Zalo. (b) <em>&quot;Ngưỡng G phút được chấp nhận?&quot;</em> → khảo sát, HY3; sai thì chỉ nhắc, không chuyển đồ. (c) <em>&quot;Vấn đề phổ biến hay chỉ ở vài nhà trọ?&quot;</em> → hỏi ≥ 3 nhà trọ khác nhau.</p>
+<p><strong>Tuyên bố vấn đề (POV)</strong> [1, tr.43]:</p>
+<blockquote>
+<p>Sinh viên ở trọ dùng chung máy giặt cần một cách để <strong>biết chắc lượt và thời điểm máy sẵn sàng</strong>, bởi vì họ ngại phải chạy lên xuống nhiều lần giữa giờ học – ôn thi và ngại va chạm khi phải nhắc người khác lấy đồ.</p>
+</blockquote>
+<p>Đối chiếu tiêu chí <em>cụ thể – thực tế – truyền cảm hứng</em> [1, tr.44]: POV chỉ một nhóm người dùng và một nhu cầu; dựa trên insight ở 2.2; không chứa giải pháp nên mở ra nhiều hướng cho Ideate.</p>
+<p><strong>How Might We:</strong> HMW1 — giúp sinh viên biết trạng thái máy mà không phải đến tận nơi? HMW2 — xếp lượt công bằng, minh bạch mà không ai phải làm &quot;trọng tài&quot;? HMW3 — nhắc lấy đồ lịch sự, không gây khó xử? HMW4 — chủ trọ nắm được sự cố và giờ cao điểm mà không tốn thêm công?</p>
+<p><strong>Tiêu chí thiết kế:</strong> C1 mở trong ≤ 5 giây, không cài app, không tài khoản · C2 tác vụ chính ≤ 3 chạm · C3 chi phí ≤ <code>[CẦN SỐ THẬT: dự toán]</code> đồng, không sửa máy · C4 giảm số lần đi vô ích và thời gian chờ so với hiện trạng đo ở 2.2 · C5 chủ trọ không phải thao tác hằng ngày.</p>
+<blockquote>
+<p>Dùng cho: Slide 5 · Web #quy-trinh (tab Define).</p>
+</blockquote>
+<h4>2.4 Phát triển ý tưởng (Ideate)</h4>
+<p>Nhóm đi theo chuỗi mở rộng → tổ chức → đào sâu → hội tụ, dùng đúng ba kỹ thuật của Câu 1:</p>
+<table>
+<thead>
+<tr>
+  <th>Bước</th>
+  <th>Kỹ thuật</th>
+  <th>Cách làm</th>
+  <th>Kết quả</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Mở rộng</td>
+  <td>Brainstorming (danh nghĩa nhóm → truyền đuốc)</td>
+  <td>5 người, 20 phút, trả lời HMW1–HMW3; không chỉ trích, khuyến khích ý lạ</td>
+  <td><code>[CẦN SỐ THẬT]</code> ý tưởng</td>
+</tr>
+<tr>
+  <td>2. Tổ chức</td>
+  <td>Mind Map</td>
+  <td>Gom ý theo 4 nhánh: Biết trạng thái · Xếp lượt · Nhắc &amp; bàn giao · Quản trị &amp; sự cố</td>
+  <td>Sơ đồ ý tưởng <code>[ảnh thật]</code></td>
+</tr>
+<tr>
+  <td>3. Đào sâu</td>
+  <td>SCAMPER</td>
+  <td>Áp dụng 7 thao tác lên <em>quy trình giặt chung hiện tại</em> (bảng dưới)</td>
+  <td>Ý tưởng cải tiến theo từng thao tác</td>
+</tr>
+<tr>
+  <td>4. Hội tụ</td>
+  <td>Bỏ phiếu theo dấu chấm [1, tr.49] → bảng tính điểm [1, tr.50–51]</td>
+  <td>Mỗi người chấm 3–5 ý tưởng; chọn 3 ý tưởng đưa vào bảng điểm 6 tiêu chí</td>
+  <td>Ý tưởng được chọn</td>
+</tr>
+</tbody>
+</table>
+<p>Ý tưởng sinh ra <code>[GIẢ ĐỊNH]</code>: <em>Biết trạng thái</em> — bảng treo cửa, QR → web, ổ cắm đo công suất. <em>Xếp lượt</em> — lịch dán cửa, nhóm Zalo riêng, hàng chờ ảo. <em>Nhắc &amp; bàn giao</em> — báo thức đặt sẵn, &quot;rổ chờ đồ&quot;, luật 10 phút. <em>Quản trị</em> — nút báo hỏng, thống kê giờ cao điểm.</p>
+<p><strong>SCAMPER trên quy trình giặt chung hiện tại:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Thao tác</th>
+  <th>Ý tưởng <code>[GIẢ ĐỊNH]</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S — Thay thế</td>
+  <td>Thay &quot;đứng canh máy&quot; bằng thông báo điện thoại; thay lịch giấy bằng mã QR</td>
+</tr>
+<tr>
+  <td>C — Kết hợp</td>
+  <td>Hàng chờ + hẹn giờ + nhắc lịch sự trong một luồng</td>
+</tr>
+<tr>
+  <td>A — Thích ứng</td>
+  <td>Mượn mô hình &quot;lấy số khám bệnh&quot; và &quot;đặt bàn nhà hàng&quot; cho máy giặt</td>
+</tr>
+<tr>
+  <td>M — Điều chỉnh</td>
+  <td>Giới hạn 1 lượt/người vào giờ cao điểm; thêm chế độ giặt nhanh 30 phút</td>
+</tr>
+<tr>
+  <td>P — Dùng cho việc khác</td>
+  <td>Dùng cùng mã QR để báo hỏng máy và thông báo cúp nước</td>
+</tr>
+<tr>
+  <td>E — Loại bỏ</td>
+  <td>Bỏ cài app, tạo tài khoản và phần cứng; bỏ việc nhắn nhóm &quot;ai đang dùng máy?&quot;</td>
+</tr>
+<tr>
+  <td>R — Sắp xếp lại</td>
+  <td>Đảo &quot;đến máy rồi mới biết&quot; thành &quot;biết trước rồi mới đến&quot;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bảng tính điểm</strong> [1, tr.50–51]. Điểm tiêu chí = trọng số × điểm thang 1–5; điểm tổng = tổng các tiêu chí: <span class="math">\(S_i=\sum_{k=1}^{6} w_k\,s_{ik}\)</span>, tối đa <span class="math">\(S_{\max}=5\sum_k w_k=105\)</span> vì <span class="math">\(\sum_k w_k = 21\)</span>. Phương án: <strong>A</strong> nhóm Zalo + lịch giấy · <strong>B</strong> QR + web hàng chờ + quy ước bàn giao · <strong>C</strong> ổ cắm thông minh + app theo dõi.</p>
+<table>
+<thead>
+<tr>
+  <th>Tiêu chí</th>
+  <th style="text-align:right">w</th>
+  <th style="text-align:right">A: điểm (w×điểm)</th>
+  <th style="text-align:right">B: điểm (w×điểm)</th>
+  <th style="text-align:right">C: điểm (w×điểm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Tính khả thi</td>
+  <td style="text-align:right">6</td>
+  <td style="text-align:right">5 (30)</td>
+  <td style="text-align:right">4 (24)</td>
+  <td style="text-align:right">2 (12)</td>
+</tr>
+<tr>
+  <td>Phù hợp chiến lược &amp; văn hóa (bối cảnh nhà trọ)</td>
+  <td style="text-align:right">4</td>
+  <td style="text-align:right">4 (16)</td>
+  <td style="text-align:right">4 (16)</td>
+  <td style="text-align:right">2 (8)</td>
+</tr>
+<tr>
+  <td>Tính mong muốn</td>
+  <td style="text-align:right">5</td>
+  <td style="text-align:right">2 (10)</td>
+  <td style="text-align:right">5 (25)</td>
+  <td style="text-align:right">4 (20)</td>
+</tr>
+<tr>
+  <td>Khả năng kinh doanh &amp; mở rộng</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">1 (3)</td>
+  <td style="text-align:right">4 (12)</td>
+  <td style="text-align:right">3 (9)</td>
+</tr>
+<tr>
+  <td>Tính bền vững</td>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">2 (4)</td>
+  <td style="text-align:right">3 (6)</td>
+  <td style="text-align:right">3 (6)</td>
+</tr>
+<tr>
+  <td>Tính thích nghi</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">2 (2)</td>
+  <td style="text-align:right">4 (4)</td>
+  <td style="text-align:right">3 (3)</td>
+</tr>
+<tr>
+  <td><strong>Tổng</strong></td>
+  <td style="text-align:right"><strong>21</strong></td>
+  <td style="text-align:right"><strong>65</strong></td>
+  <td style="text-align:right"><strong>87</strong></td>
+  <td style="text-align:right"><strong>58</strong></td>
+</tr>
+</tbody>
+</table>
+<p><code>[GIẢ ĐỊNH]</code> — nhóm chấm lại: mỗi người chấm độc lập rồi lấy trung bình. B dẫn đầu nhờ &quot;mong muốn&quot; và &quot;thích nghi&quot;, đổi lại khả thi thấp hơn A. <em>Độ nhạy:</em> đổi từng trọng số ±1 xem thứ hạng có đổi không; nếu kết quả thật khác, đổi hướng prototype theo ý tưởng thắng.</p>
+<blockquote>
+<p>Dùng cho: Slide 6 · Web #y-tuong (mind map tương tác + biểu đồ thanh điểm).</p>
+</blockquote>
+<h4>2.5 Thiết kế nguyên mẫu (Prototype)</h4>
+<p><strong>Giải pháp &quot;Lượt Giặt&quot;</strong> gồm ba lớp:</p>
+<ol>
+<li><strong>Vật lý</strong> — mã QR dán trên máy; &quot;rổ chờ đồ&quot; (rổ sạch đặt cạnh máy); biển quy ước 3 dòng.</li>
+<li><strong>Số</strong> — trang web mở bằng camera: không cài app, không tài khoản, nhận diện bằng số phòng; xem trạng thái, xếp lượt, bắt đầu giặt, báo sự cố; nhắc bằng thông báo trình duyệt hoặc báo thức/lịch có sẵn <code>[cần thử trên iOS và Android]</code>.</li>
+<li><strong>Quy ước &quot;ba mốc&quot;</strong> — (i) 5 phút trước khi xong: nhắc người đang giặt và người kế tiếp; (ii) khi xong: nhắc lấy đồ; (iii) quá <em>G</em> phút chưa lấy (mặc định 10 <code>[GIẢ ĐỊNH — chốt theo khảo sát]</code>): người kế tiếp được &quot;nhắc nhẹ&quot; và, nếu khảo sát cho thấy chấp nhận được, chuyển đồ sang rổ chờ.</li>
+</ol>
+<p>Nguyên mẫu theo bốn thành phần của bài giảng [1, tr.55–56]:</p>
+<table>
+<thead>
+<tr>
+  <th>Thành phần</th>
+  <th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Con người</td>
+  <td>Sinh viên 18–22 tuổi ở trọ/KTX; chủ trọ (xem báo cáo sự cố)</td>
+</tr>
+<tr>
+  <td>Đối tượng</td>
+  <td><strong>Vật thể:</strong> máy giặt (không sửa), mã QR, rổ chờ, điện thoại · <strong>Phi vật thể:</strong> trang web (giao diện, chức năng xếp lượt và nhắc)</td>
+</tr>
+<tr>
+  <td>Vị trí</td>
+  <td>Khu giặt (sân thượng/tầng trệt) và phòng riêng khi chờ</td>
+</tr>
+<tr>
+  <td>Tương tác</td>
+  <td>Quét QR → chạm &quot;Xếp lượt&quot;/&quot;Bắt đầu&quot; → nhận nhắc → lấy đồ</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hai mức trung thực</strong> [1, tr.54–55]: <em>v0 (giấy)</em> — 6 màn hình vẽ tay + đạo cụ (QR in, rổ, biển), một thành viên &quot;đóng vai hệ thống&quot; nhắn nhắc thủ công; <em>v1/v2 (web bấm được)</em> — trung thực cao, dùng cho 2 vòng kiểm thử. Nhóm bám sáu nguyên tắc nguyên mẫu [1, tr.51–53]: đơn giản hóa (6 màn hình), hướng người dùng (thử với sinh viên thật), lặp và cải tiến (2 vòng), linh hoạt (<em>G</em> chỉnh được), chi phí hợp lý (≈ 0 đồng), tập trung mục tiêu (mỗi vòng 1–2 giả thuyết).</p>
+<p><strong>Sáu màn hình của bản mẫu:</strong> S1 Trạng thái máy · S2 Xếp lượt · S3 Bắt đầu giặt · S4 Đang giặt · S5 Nhắc &amp; bàn giao · S6 Báo sự cố; trạng thái thể hiện bằng màu + biểu tượng + chữ (Trống · Đang giặt · Xong – chờ lấy đồ) <code>[chèn 2–3 ảnh chụp màn hình thật]</code>.</p>
+<pre><code class="language-mermaid">flowchart LR
+  A[&quot;Quét QR trên máy&quot;] --&gt; B{&quot;Máy trống?&quot;}
+  B -- &quot;Có&quot; --&gt; C[&quot;Bắt đầu giặt và đặt hẹn giờ&quot;]
+  B -- &quot;Không&quot; --&gt; D[&quot;Xếp lượt bằng số phòng&quot;]
+  C --&gt; E[&quot;Nhắc 5 phút trước khi xong&quot;]
+  D --&gt; E
+  E --&gt; F[&quot;Xong: nhắc lấy đồ&quot;]
+  F --&gt; G{&quot;Quá G phút chưa lấy?&quot;}
+  G -- &quot;Không&quot; --&gt; H[&quot;Máy trống: báo người kế tiếp&quot;]
+  G -- &quot;Có&quot; --&gt; I[&quot;Nhắc nhẹ và dùng rổ chờ&quot;]
+  I --&gt; H
+</code></pre>
+<p><strong>Chi phí</strong> so với tiêu chí C3: in và ép plastic mã QR <code>[CẦN SỐ THẬT]</code> đ; rổ chờ <code>[CẦN SỐ THẬT]</code> đ; biển quy ước <code>[CẦN SỐ THẬT]</code> đ; lưu trữ web 0 đ (trang tĩnh) → <strong>tổng <code>[CẦN SỐ THẬT]</code> đ</strong>. Video giới thiệu sản phẩm (3–5 phút) nộp kèm báo cáo. Bản demo web: <code>[đường dẫn]</code>.</p>
+<blockquote>
+<p>Dùng cho: Slide 7–8 · Web #prototype · Video cảnh C4–C5. Mã giả và mô hình dữ liệu: Phần D.</p>
+</blockquote>
+<h4>2.6 Kiểm thử và điều chỉnh (Test)</h4>
+<p><strong>Giả thuyết và tiêu chí đạt — đặt trước khi thử</strong> [1, tr.62, 69–70]:</p>
+<table>
+<thead>
+<tr>
+  <th>Mã</th>
+  <th>Giả thuyết</th>
+  <th>Chỉ số</th>
+  <th>Tiêu chí đạt <code>[GIẢ ĐỊNH — nhóm tự chốt]</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>HY1</td>
+  <td>Người dùng lần đầu xếp lượt được mà không cần hướng dẫn</td>
+  <td>Tỷ lệ hoàn thành nhiệm vụ T2</td>
+  <td>≥ 80%</td>
+</tr>
+<tr>
+  <td>HY2</td>
+  <td>Người dùng hiểu trạng thái máy ngay</td>
+  <td>Thời gian đọc đúng trạng thái (T1)</td>
+  <td>≤ 5 giây</td>
+</tr>
+<tr>
+  <td>HY3</td>
+  <td>Người dùng chấp nhận quy ước &quot;quá G phút thì nhắc nhẹ/rổ chờ&quot;</td>
+  <td>Điểm Likert 1–5</td>
+  <td>≥ 4,0</td>
+</tr>
+<tr>
+  <td>HY4</td>
+  <td>Bố cục A (nút lớn giữa màn hình) tốt hơn B (nút nhỏ trong thẻ máy)</td>
+  <td>Tỷ lệ bấm đúng trong 30 giây</td>
+  <td>A &gt; B</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kế hoạch.</strong> 2 vòng × 3–4 người (bài giảng gợi ý 3–7 người/vòng [1, tr.63]), đa dạng: năm nhất chưa quen công nghệ, năm cao, một người hoài nghi, một chủ trọ cho màn S6 <code>[CẦN SỐ THẬT: thành phần thực tế]</code>. Nhiệm vụ: T1 đọc trạng thái · T2 xếp lượt · T3 bắt đầu giặt · T4 báo đã lấy đồ sau khi nhận nhắc · T5 báo sự cố. Cách làm [1, tr.63–66]: đóng vai tại khu giặt hoặc góc dựng sẵn, A/B mini (3 + 3 người), người quan sát không hướng dẫn, người thử &quot;nghĩ thành tiếng&quot;, cuối buổi phỏng vấn bằng câu hỏi mở, trung lập. Bảng giả thuyết là <em>phần thử nghiệm</em> của Lưới thử nghiệm (giả thuyết – cách tiến hành – thông số – tiêu chí); mục Bài học là <em>phần bài học</em> [1, tr.69–70].</p>
+<p><strong>Phản hồi theo lưới 4 ô</strong> [1, tr.68]:</p>
+<table>
+<thead>
+<tr>
+  <th>Vòng</th>
+  <th>Người dùng thích gì</th>
+  <th>Mong muốn / phê bình xây dựng</th>
+  <th>Câu hỏi nảy sinh</th>
+  <th>Ý tưởng mới</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tổng hợp phản hồi theo ba bước</strong> [1, tr.71]: (1) tập hợp — mỗi thành viên ghi ra giấy note mọi điều người dùng nói, làm, thể hiện, kể cả hành vi và nét mặt; (2) tổng hợp, xác định vấn đề cốt lõi và lên ý tưởng chỉnh sửa; (3) chỉnh nguyên mẫu rồi thử lại.</p>
+<p><strong>Thay đổi sau thử nghiệm:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Phát hiện (vòng 1)</th>
+  <th>Thay đổi (v2)</th>
+  <th>Kết quả (vòng 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>[GIẢ ĐỊNH — ví dụ cách ghi]</code> 3/4 người không thấy nút &quot;Xếp lượt&quot; (nút nhỏ trong thẻ máy)</td>
+  <td>Phóng to nút, đặt giữa màn hình</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/4 bấm đúng</td>
+</tr>
+<tr>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+</tr>
+<tr>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bài học</strong> <code>[CẦN SỐ THẬT]</code>: nêu 2–3 bài học, kể cả giả thuyết bị bác bỏ. Minh chứng: ảnh (không lộ mặt, không có đồ cá nhân), ghi chú, phiếu quan sát [1, tr.70].</p>
+<blockquote>
+<p>Dùng cho: Slide 9 · Web #kiem-thu (biểu đồ vòng 1 → 2) · Video cảnh C6.</p>
+</blockquote>
+<h4>2.7 Kết quả và tác động của dự án</h4>
+<p><strong>Kết quả thử nghiệm:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Giả thuyết</th>
+  <th>Chỉ số</th>
+  <th>Tiêu chí</th>
+  <th>Vòng 1</th>
+  <th>Vòng 2</th>
+  <th>Kết luận</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>HY1</td>
+  <td>Tỷ lệ hoàn thành T2</td>
+  <td>≥ 80%</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/n</td>
+  <td><code>[CẦN SỐ THẬT]</code> x/n</td>
+  <td>Đạt / chưa đạt</td>
+</tr>
+<tr>
+  <td>HY2</td>
+  <td>Thời gian đọc trạng thái</td>
+  <td>≤ 5 giây</td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td>Đạt / chưa đạt</td>
+</tr>
+<tr>
+  <td>HY3</td>
+  <td>Likert chấp nhận quy ước</td>
+  <td>≥ 4,0</td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td>Đạt / chưa đạt</td>
+</tr>
+<tr>
+  <td>HY4</td>
+  <td>Tỷ lệ bấm đúng A so với B</td>
+  <td>A &gt; B</td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td>Chọn A / B</td>
+</tr>
+</tbody>
+</table>
+<p>Mẫu nhỏ nên báo cáo số thô (x/n) cùng phần trăm.</p>
+<p><strong>Tác động ước tính.</strong> Thời gian tiết kiệm mỗi tuần của một khu giặt chung:</p>
+<p>$<span class="math">\(\Delta T_{\text{tuần}} = N \cdot f \cdot \left(t_{\text{trước}} - t_{\text{sau}}\right)\)</span>$</p>
+<p>với <em>N</em>: số sinh viên dùng chung một máy; <em>f</em>: số lần giặt/người/tuần; <span class="math">\(t_{\text{trước}}\)</span>: thời gian lãng phí mỗi lần (đi lại + chờ) đo ở 2.2; <span class="math">\(t_{\text{sau}}\)</span>: ước tính từ thử nghiệm. <em>Minh họa (số giả định, <strong>không dùng làm kết quả nếu chưa đo</strong>):</em> N = 30, f = 2, <span class="math">\(t_{\text{trước}}\)</span> = 15′, <span class="math">\(t_{\text{sau}}\)</span> = 5′ → ΔT = 30 × 2 × 10′ = 600′ = 10 giờ/tuần.</p>
+<p><strong>Giá trị tạo ra</strong> (ISO 56000: tạo hoặc tái phân bổ giá trị [1, tr.2–3]): <em>người dùng</em> — bớt đi lại và chờ, bớt căng thẳng; <em>chủ trọ</em> — nắm giờ cao điểm và sự cố, ít khiếu nại; <em>cộng đồng nhà trọ</em> — bớt xích mích nhờ quy ước chung <code>[CẦN SỐ THẬT: bằng chứng từ test/phỏng vấn]</code>.</p>
+<p><strong>Hạn chế và hướng phát triển.</strong> Mẫu nhỏ (n ≈ <code>[CẦN SỐ THẬT]</code>) nên kết quả chỉ mang tính định hướng; thời gian giặt do người dùng tự khai nên có sai số; thông báo iOS/Android chưa kiểm chứng đầy đủ; chưa pilot nhiều ngày. Tiếp theo: pilot 1–2 tuần tại một nhà trọ, thêm ổ cắm đo công suất (tùy chọn), nhắc qua Zalo/Telegram, thống kê cho chủ trọ, nhân rộng sang nhà trọ/KTX khác.</p>
+<blockquote>
+<p>Dùng cho: Slide 10–11 · Web #tac-dong (thanh trượt N, f, t_trước, t_sau → ΔT).</p>
+</blockquote>
+<h3>A6. Kết luận</h3>
+<p>Dự án cho thấy Design Thinking đặt người dùng vào trung tâm: nhờ thấu cảm, nhóm chuyển từ câu hỏi &quot;làm ứng dụng gì?&quot; sang &quot;sinh viên cần gì và vì sao?&quot;; nhờ Define, vấn đề thành POV không chứa giải pháp; nhờ ba kỹ thuật ở Câu 1, Ideate vừa nhiều ý (Brainstorming), vừa có cấu trúc (Mind Map), vừa sâu (SCAMPER); nhờ nguyên mẫu rẻ và hai vòng kiểm thử, rủi ro lộ ra sớm. Kết quả chính: <code>[CẦN SỐ THẬT: một câu nêu số liệu nổi bật]</code>. Bài học lớn nhất: <code>[CẦN SỐ THẬT: điều bất ngờ nhất khi thử nghiệm]</code>. Bước tiếp theo: pilot nhiều ngày tại một nhà trọ và đo lại các chỉ số ở 2.7.</p>
+<h3>A7. Tài liệu tham khảo</h3>
+<p>[1] Từ Thảo Hương Giang, Nguyễn Thị Ngọc Anh (2025). <em>Bài giảng môn học Kỹ năng đổi mới sáng tạo</em>. Học viện Công nghệ Bưu chính Viễn thông, Hà Nội (lưu hành nội bộ).<br />
+[2] Eberle, B. (1971). <em>SCAMPER: Games for Imagination Development</em>. D.O.K. Publishers.<br />
+[3] Buzan, T., &amp; Buzan, B. (1994). <em>The Mind Map Book</em>. BBC Books.<br />
+[4] OECD &amp; Eurostat (2005). <em>Oslo Manual: Guidelines for Collecting and Interpreting Innovation Data</em>. OECD Publishing.<br />
+[5] Hasso Plattner Institute of Design at Stanford (2023). <em>An Introduction to Design Thinking Process Guide</em>.<br />
+[6] UNC Information Technology Services (09/12/2022). &quot;Laundry system upgrade&quot;. <a href="https://its.unc.edu/2022/12/09/laundry-system-upgrade">https://its.unc.edu/2022/12/09/laundry-system-upgrade</a><br />
+[7] University of Minnesota Housing &amp; Residential Life. &quot;Laundry&quot;. <a href="https://housing.umn.edu/info-desk/laundry">https://housing.umn.edu/info-desk/laundry</a><br />
+[8] Penn State University (27/09/2016). &quot;Housing pilots WashAlert app in residence hall laundry facilities&quot;. <a href="https://www.psu.edu/news/campus-life/story/housing-pilots-washalert-app-residence-hall-laundry-facilities">https://www.psu.edu/news/campus-life/story/housing-pilots-washalert-app-residence-hall-laundry-facilities</a><br />
+[9] University of Washington, CSE 440 (Winter 2019). &quot;Laundr — Shared laundry made tolerable&quot;. <a href="https://courses.cs.washington.edu/courses/cse440/19wi/assets/projects/laundr">https://courses.cs.washington.edu/courses/cse440/19wi/assets/projects/laundr</a><br />
+[10] Product Hunt. &quot;Çamaşırhanem — Real-time laundry tracking for dorms and shared spaces&quot;. <a href="https://www.producthunt.com/products/camasirhanem">https://www.producthunt.com/products/camasirhanem</a><br />
+[11] FPT Shop. &quot;Doma: Giải pháp công nghệ giúp cư dân kết nối hiệu quả với ban quản lý trong thời đại số&quot;. <a href="https://fptshop.com.vn/tin-tuc/danh-gia/doma-179639">https://fptshop.com.vn/tin-tuc/danh-gia/doma-179639</a><br />
+[12] Apple App Store. &quot;Nhatro24h: Tìm trọ, Thuê phòng&quot;. <a href="https://apps.apple.com/us/app/nhatro24h/id6447742011">https://apps.apple.com/us/app/nhatro24h/id6447742011</a><br />
+[13] Apple App Store. &quot;WASH-Connect&quot; (mục đánh giá của người dùng). <a href="https://apps.apple.com/us/app/id1469627109">https://apps.apple.com/us/app/id1469627109</a></p>
+<p><em>Ngày truy cập các nguồn web: 01/12/2026. Số trang &quot;tr.&quot; trích từ [1] là số in ở chân trang. Thêm các nguồn nhóm tự tìm khi lặp lại phần tìm kiếm ở mục 2.1.</em></p>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-B" >
+      <summary><span class="source-index">B / SLIDE 12 TRANG</span><span class="source-summary">## PHẦN B — SLIDE 12 TRANG (THUYẾT TRÌNH 8 PHÚT)</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN B — SLIDE 12 TRANG (THUYẾT TRÌNH 8 PHÚT)</h2>
+<h3>B1. Phân bổ thời gian và người nói</h3>
+<p>Đề: trình bày 8 phút, vấn đáp 5 phút. Kế hoạch dùng <strong>7 phút 45 giây</strong>, chừa 15 giây đệm. Tốc độ nói ước tính ~190 âm tiết/phút (chậm, rõ, có ngắt nghỉ) — <strong>bấm giờ khi tập và chỉnh lại</strong>.</p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:right">#</th>
+  <th>Slide</th>
+  <th style="text-align:right">Thời lượng</th>
+  <th>Người nói</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:right">1</td>
+  <td>Mở đầu</td>
+  <td style="text-align:right">0:25</td>
+  <td>N1</td>
+</tr>
+<tr>
+  <td style="text-align:right">2</td>
+  <td>Bối cảnh và vấn đề</td>
+  <td style="text-align:right">0:40</td>
+  <td>N1</td>
+</tr>
+<tr>
+  <td style="text-align:right">3</td>
+  <td>Lộ trình và ba kỹ thuật</td>
+  <td style="text-align:right">0:30</td>
+  <td>N1</td>
+</tr>
+<tr>
+  <td style="text-align:right">4</td>
+  <td>Empathize</td>
+  <td style="text-align:right">0:55</td>
+  <td>N2</td>
+</tr>
+<tr>
+  <td style="text-align:right">5</td>
+  <td>Define</td>
+  <td style="text-align:right">0:40</td>
+  <td>N2</td>
+</tr>
+<tr>
+  <td style="text-align:right">6</td>
+  <td>Ideate</td>
+  <td style="text-align:right">0:55</td>
+  <td>N3</td>
+</tr>
+<tr>
+  <td style="text-align:right">7</td>
+  <td>Giải pháp &quot;Lượt Giặt&quot;</td>
+  <td style="text-align:right">0:40</td>
+  <td>N3</td>
+</tr>
+<tr>
+  <td style="text-align:right">8</td>
+  <td>Prototype</td>
+  <td style="text-align:right">0:45</td>
+  <td>N4</td>
+</tr>
+<tr>
+  <td style="text-align:right">9</td>
+  <td>Test</td>
+  <td style="text-align:right">0:55</td>
+  <td>N4</td>
+</tr>
+<tr>
+  <td style="text-align:right">10</td>
+  <td>Kết quả và tác động</td>
+  <td style="text-align:right">0:45</td>
+  <td>N5</td>
+</tr>
+<tr>
+  <td style="text-align:right">11</td>
+  <td>Bài học và hướng phát triển</td>
+  <td style="text-align:right">0:25</td>
+  <td>N5</td>
+</tr>
+<tr>
+  <td style="text-align:right">12</td>
+  <td>Cảm ơn và vấn đáp</td>
+  <td style="text-align:right">0:10</td>
+  <td>N5</td>
+</tr>
+<tr>
+  <td style="text-align:right"></td>
+  <td><strong>Tổng</strong></td>
+  <td style="text-align:right"><strong>7:45</strong></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<p>Phân vai theo 5 người; nhóm có số người khác thì gộp/chia lại, miễn mỗi thành viên nói ít nhất một phần.</p>
+<h3>B2. Nội dung từng slide</h3>
+<p>Quy tắc chung: 16:9; mỗi slide <strong>một thông điệp</strong>, ghi thành câu khẳng định ở tiêu đề; ≤ 30 chữ ngoài tiêu đề; cỡ chữ ≥ 24 pt; một hình hoặc biểu đồ lớn thay cho đoạn văn; số liệu thật có nguồn nhỏ ở góc; không đọc nguyên văn slide. Chỗ <code>[…]</code> trong lời thoại là số/trích lời thật phải thay trước khi tập.</p>
+<h4>Slide 1 — Mở đầu (0:25)</h4>
+<p><strong>Trên slide:</strong> tên đề tài + giải pháp &quot;Lượt Giặt&quot; · số nhóm, thành viên · mã QR mở bản demo web.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Kính chào thầy cô và các bạn. Nhóm em là nhóm [số]. Bạn đã bao giờ leo lên sân thượng ba lần trong một tối mà vẫn chưa giặt được đồ chưa? Hôm nay nhóm em trình bày cách dùng tư duy thiết kế để cải tiến việc dùng chung máy giặt ở nhà trọ, với giải pháp mang tên Lượt Giặt.</p>
+</blockquote>
+<h4>Slide 2 — Bối cảnh và vấn đề (0:40)</h4>
+<p><strong>Trên slide:</strong> tiêu đề &quot;Máy giặt chung: ai cũng cần, không ai biết khi nào trống&quot; · hình hành trình (journey map) · 3 giả thuyết H1–H3 · một số liệu khảo sát <code>[CẦN SỐ THẬT]</code>.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Ở nhà trọ, một hoặc hai máy giặt phục vụ cả chục phòng. Qua khảo sát, [x] phần trăm bạn từng đi lên khu giặt nhưng máy đang bận. Người dùng chính là sinh viên, còn chủ trọ là người trả chi phí và vận hành, nên giải pháp phải làm hài lòng cả hai. Các ứng dụng đặt máy giặt ở ký túc xá nước ngoài thường dựa vào máy thông minh hoặc cảm biến, nên khó áp dụng cho nhà trọ chỉ có máy thường. Khoảng trống đó là cơ hội của nhóm: một giải pháp nhẹ, không phần cứng, không cần cài ứng dụng.</p>
+</blockquote>
+<h4>Slide 3 — Lộ trình và ba kỹ thuật (0:30)</h4>
+<p><strong>Trên slide:</strong> sơ đồ 5 bước (Empathize → Define → Ideate → Prototype → Test, mũi tên lặp) · dưới mỗi bước một dòng kỹ thuật: phỏng vấn · quan sát · khảo sát / 5W1H · 5 Whys · POV / <strong>Brainstorming → Mind Map → SCAMPER</strong> / giấy → web / đóng vai · A/B · phỏng vấn.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Nhóm đi theo quy trình năm bước của Stanford d.school: thấu cảm, xác định vấn đề, phát triển ý tưởng, tạo nguyên mẫu và kiểm thử. Ở bước ý tưởng, nhóm dùng đủ ba kỹ thuật ở Câu 1: Brainstorming để có thật nhiều ý, Mind Map để gom nhóm, và SCAMPER để đào sâu từng ý. Quy trình là vòng lặp, nên có lúc nhóm quay lại bước trước.</p>
+</blockquote>
+<h4>Slide 4 — Empathize (0:55)</h4>
+<p><strong>Trên slide:</strong> &quot;Thấu cảm: nhóm lắng nghe [n] sinh viên và [m] chủ trọ&quot; · 3 thẻ insight I1–I3 kèm số liệu thật · một câu trích lời.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Ở bước thấu cảm, nhóm phỏng vấn [n] sinh viên và [m] chủ trọ, quan sát [k] buổi giờ cao điểm và thu [p] phản hồi khảo sát. Nhóm luôn xin phép và không chụp người hay đồ cá nhân. Từ đó nhóm vẽ chân dung người dùng, bản đồ thấu cảm và bản đồ hành trình. Ba phát hiện nổi bật. Một, sinh viên mất thời gian đi lại vô ích vì không biết trạng thái máy. Hai, đồ bị bỏ quên trong máy và ai cũng ngại nhắc. Ba, xếp lượt bằng tin nhắn nhóm dễ nhầm lẫn. Có bạn nói rằng: [trích lời thật]. Còn chủ trọ cho biết họ không có dữ liệu về giờ cao điểm hay sự cố máy.</p>
+</blockquote>
+<h4>Slide 5 — Define (0:40)</h4>
+<p><strong>Trên slide:</strong> chuỗi 5 Whys rút gọn · nguyên nhân gốc · POV · 3 câu HMW.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Từ dữ liệu, nhóm dùng 5W1H và năm câu hỏi tại sao. Hiện tượng sinh viên lên khu giặt nhưng máy bận dẫn tới nguyên nhân gốc: thiếu một cách chia sẻ trạng thái và lượt với chi phí thấp, gắn với quy ước ứng xử chung. Nhóm phát biểu vấn đề thành một câu: sinh viên ở trọ cần một cách để biết chắc lượt và thời điểm máy sẵn sàng, bởi vì họ ngại chạy lên xuống nhiều lần và ngại va chạm khi nhắc người khác lấy đồ. Câu này không chứa giải pháp, nên mở ra nhiều hướng sáng tạo.</p>
+</blockquote>
+<h4>Slide 6 — Ideate (0:55)</h4>
+<p><strong>Trên slide:</strong> 4 ô nối nhau: Brainstorming ([n] ý) → Mind Map (4 nhánh) → SCAMPER (7 thao tác) → bảng điểm (biểu đồ thanh A/B/C) · ảnh bảng dán note thật.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Ở giai đoạn ý tưởng, nhóm brainstorm hai mươi phút theo danh nghĩa nhóm, được [n] ý tưởng, với nguyên tắc không chỉ trích. Sau đó nhóm gom bằng Mind Map thành bốn nhánh: biết trạng thái, xếp lượt, nhắc và bàn giao, quản trị sự cố. Tiếp theo, SCAMPER giúp đào sâu, ví dụ loại bỏ việc cài ứng dụng và phần cứng, hoặc mượn mô hình lấy số khám bệnh cho máy giặt. Cuối cùng, nhóm bỏ phiếu rồi dùng bảng tính điểm sáu tiêu chí. Phương án B, gồm mã QR, web hàng chờ và quy ước bàn giao, đạt [tổng điểm] trên 105 điểm, cao hơn hai phương án còn lại.</p>
+</blockquote>
+<h4>Slide 7 — Giải pháp &quot;Lượt Giặt&quot; (0:40)</h4>
+<p><strong>Trên slide:</strong> sơ đồ 3 lớp: Vật lý (QR · rổ chờ · biển) / Số (web không cài app) / Quy ước (ba mốc) · chi phí <code>[CẦN SỐ THẬT]</code>.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Lượt Giặt có ba lớp. Lớp vật lý gồm mã QR dán trên máy, rổ chờ đồ và biển quy ước. Lớp số là một trang web mở bằng camera, không cài ứng dụng, không tạo tài khoản, chỉ cần số phòng. Lớp quy ước là luật ba mốc: nhắc trước năm phút, nhắc khi xong, và nếu quá [G] phút chưa lấy đồ thì người kế tiếp được nhắc nhẹ. Chủ trọ không phải thao tác hằng ngày. Chi phí ban đầu của giải pháp là [x] đồng.</p>
+</blockquote>
+<h4>Slide 8 — Prototype (0:45)</h4>
+<p><strong>Trên slide:</strong> ảnh chụp màn hình S1–S5 (điện thoại) · đoạn video 20–30 giây tự chạy · mã QR mở demo · nhãn &quot;v0 giấy → v1 → v2&quot;.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Nhóm làm nguyên mẫu ở hai mức: bản giấy sáu màn hình để thử nhanh, và bản web bấm được để thử sát thực tế. Mời thầy cô xem đoạn demo ngắn: quét mã QR, thấy máy đang giặt còn hai mươi ba phút, bấm xếp lượt, nhận nhắc trước năm phút, rồi nhắc lấy đồ. Để trình bày nhanh, bản demo có chế độ tua thời gian. Thầy cô có thể quét mã trên màn hình để tự thử. Video giới thiệu đầy đủ dài [x] phút.</p>
+</blockquote>
+<h4>Slide 9 — Test (0:55)</h4>
+<p><strong>Trên slide:</strong> bảng HY1–HY4: tiêu chí | vòng 1 | vòng 2 (biểu đồ cột nhóm) · một thay đổi nổi bật &quot;trước/sau&quot; (ảnh hai bản).</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Nhóm thử nghiệm hai vòng, mỗi vòng ba đến bốn người, gồm sinh viên năm nhất, sinh viên năm cao và chủ trọ. Nhóm đặt trước bốn giả thuyết cùng tiêu chí đạt, chẳng hạn tỷ lệ hoàn thành xếp lượt từ tám mươi phần trăm. Người thử nghĩ thành tiếng, người quan sát không hướng dẫn. Phương pháp gồm đóng vai, A/B test hai bố cục nút, và phỏng vấn sau thử nghiệm. Vòng một có [x] trên [n] người hoàn thành xếp lượt; phản hồi chính là [phát hiện]. Nhóm sửa [thay đổi], và vòng hai đạt [kết quả].</p>
+</blockquote>
+<h4>Slide 10 — Kết quả và tác động (0:45)</h4>
+<p><strong>Trên slide:</strong> số lớn &quot;[x]/4 giả thuyết đạt&quot; · công thức ΔT + số đo thật · 3 biểu tượng tác động (người dùng, chủ trọ, cộng đồng) · dòng &quot;Hạn chế&quot;.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Về kết quả, [x] trên bốn giả thuyết đạt tiêu chí. Về tác động, nếu [N] sinh viên giặt [f] lần mỗi tuần và mỗi lần tiết kiệm [Δt] phút thì tiết kiệm được [X] giờ mỗi tuần, theo công thức trên slide. Chủ trọ có dữ liệu về giờ cao điểm và sự cố, cộng đồng nhà trọ bớt xích mích. Theo phân loại trong bài giảng, đây là đổi mới dịch vụ và quy trình, mức gia tăng, phạm vi cục bộ. Nhóm cũng nêu rõ hạn chế: mẫu nhỏ, thời gian giặt do người dùng tự khai, và thông báo trên iOS cần kiểm chứng thêm.</p>
+</blockquote>
+<h4>Slide 11 — Bài học và hướng phát triển (0:25)</h4>
+<p><strong>Trên slide:</strong> 3 bài học (mỗi bài một dòng) · lộ trình: pilot 2 tuần → ổ cắm đo công suất (tùy chọn) → nhân rộng.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Bài học lớn nhất của nhóm là [điều bất ngờ nhất]. Giả thuyết ban đầu của nhóm đã được dữ liệu điều chỉnh ở [điểm cụ thể]. Bước tiếp theo là pilot hai tuần tại một nhà trọ, thêm ổ cắm đo công suất tùy chọn, rồi nhân rộng.</p>
+</blockquote>
+<h4>Slide 12 — Cảm ơn và vấn đáp (0:10)</h4>
+<p><strong>Trên slide:</strong> &quot;Cảm ơn thầy cô — xin mời đặt câu hỏi&quot; · mã QR demo · khẩu hiệu &quot;Biết lượt · Biết giờ · Không cần cài app&quot;.</p>
+<p><strong>Lời thoại:</strong></p>
+<blockquote>
+<p>Nhóm em xin cảm ơn thầy cô đã lắng nghe. Xin mời thầy cô đặt câu hỏi.</p>
+</blockquote>
+<h3>B3. Slide dự phòng và mẹo trình bày</h3>
+<ul>
+<li><strong>Hai slide ẩn (không đưa vào báo cáo để khỏi vượt 20 trang):</strong> (a) bảng so sánh SCAMPER · Mind Map · Brainstorming (mục 1.4); (b) bảng điểm chi tiết 6 tiêu chí (mục 2.4). Mở ra khi giảng viên hỏi.</li>
+<li>Một người chuyển slide; người nói đứng cạnh màn hình, nhìn hội đồng, không quay lưng đọc.</li>
+<li>Demo: đặt video 25 giây trong slide 8 (chạy offline), phòng khi mạng hoặc điện thoại trục trặc.</li>
+<li>Tập đủ 2 lần có bấm giờ; mốc kiểm tra: hết slide 5 ≈ 3:10, hết slide 9 ≈ 6:50.</li>
+</ul>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-C" >
+      <summary><span class="source-index">C / KỊCH BẢN VIDEO</span><span class="source-summary">## PHẦN C — KỊCH BẢN VIDEO GIỚI THIỆU SẢN PHẨM (4 PHÚT 05 GIÂY)</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN C — KỊCH BẢN VIDEO GIỚI THIỆU SẢN PHẨM (4 PHÚT 05 GIÂY)</h2>
+<p>Đề yêu cầu video 3–5 phút cho phần Prototype. Kịch bản dài <strong>4:05</strong>. Tốc độ lời dẫn ước tính ~155 âm tiết/phút (chậm hơn thuyết trình trực tiếp vì còn hình minh họa). Quay ngang 16:9, 1080p; phụ đề tiếng Việt; nhạc nền không bản quyền (ghi nguồn); xuất MP4 (H.264). Đặt tên: <code>Video_SKD1111_[số lớp]_[tên nhóm]</code>. Chỉ cho thành viên nhóm hoặc người đã đồng ý lên hình; không quay mặt, đồ cá nhân của người khác.</p>
+<h4>Cảnh C1 — Mở đầu gây chú ý (0:00–0:15)</h4>
+<p><strong>Hình:</strong> cầu thang tối, một bạn ôm giỏ đồ bước lên khu giặt; cận cảnh máy giặt đang chạy, bảng &quot;đang dùng&quot;. <strong>Chữ:</strong> &quot;Lần thứ mấy trong tối nay?&quot;</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Tối nay, bạn đã lên sân thượng bao nhiêu lần? Máy giặt vẫn bận, và bạn không biết bao giờ đến lượt.</p>
+</blockquote>
+<h4>Cảnh C2 — Vấn đề (0:15–0:40)</h4>
+<p><strong>Hình:</strong> 3 thẻ số liệu thật từ khảo sát (đi vô ích · đồ bị bỏ quên · ngại nhắc) + ảnh ghi chú phỏng vấn đã che tên. <strong>Chữ:</strong> số liệu <code>[CẦN SỐ THẬT]</code>.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Ở nhà trọ, một chiếc máy giặt phục vụ cả chục phòng. Nhóm đã phỏng vấn [n] sinh viên và khảo sát [p] bạn: [x] phần trăm từng đi lại vô ích, nhiều bạn quên lấy đồ, và rất ngại nhắc người khác.</p>
+</blockquote>
+<h4>Cảnh C3 — Hành trình thiết kế (0:40–1:10)</h4>
+<p><strong>Hình:</strong> 5 biểu tượng Empathize → Test hiện lần lượt; ảnh bảng brainstorm, Mind Map, bảng SCAMPER. <strong>Chữ:</strong> tên 5 bước; &quot;Brainstorming · Mind Map · SCAMPER&quot;.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Nhóm đi theo năm bước tư duy thiết kế. Thấu cảm bằng phỏng vấn và quan sát. Xác định vấn đề bằng năm câu hỏi tại sao. Phát triển ý tưởng bằng Brainstorming, Mind Map và SCAMPER. Rồi tạo nguyên mẫu và kiểm thử với người dùng thật.</p>
+</blockquote>
+<h4>Cảnh C4 — Giải pháp (1:10–1:40)</h4>
+<p><strong>Hình:</strong> mã QR dán trên máy; rổ chờ; biển quy ước; sơ đồ 3 lớp. <strong>Chữ:</strong> &quot;Lượt Giặt — biết lượt · biết giờ · không cần cài app&quot;.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Giải pháp mang tên Lượt Giặt gồm ba phần: mã QR dán trên máy, một trang web không cần cài ứng dụng, và luật ba mốc để bàn giao máy lịch sự: nhắc trước năm phút, nhắc khi xong, và nhắc nhẹ nếu quá mười phút.</p>
+</blockquote>
+<h4>Cảnh C5 — Demo (1:40–3:00)</h4>
+<p><strong>Hình:</strong> ghi màn hình điện thoại ở chế độ tua ×60 theo thứ tự: quét QR → S1 (đang giặt, còn 23′) → S2 xếp lượt → S3 → S4 → S5 nhắc trước 5′ → nhắc lấy đồ → quá G phút bấm &quot;Nhắc nhẹ&quot; + cảnh đặt đồ vào rổ chờ → S6 báo sự cố. Cắt xen cảnh đóng vai ngoài đời. <strong>Chữ:</strong> số thứ tự bước 1–6 và mốc thời gian tua.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Bạn quét mã QR trên máy. Màn hình cho biết máy đang giặt, còn hai mươi ba phút. Bạn bấm Xếp lượt và nhập số phòng. Khi máy sắp xong, bạn nhận nhắc trước năm phút. Máy xong, người giặt nhận nhắc lấy đồ. Nếu quá mười phút, người kế tiếp bấm Nhắc nhẹ và đặt đồ vào rổ chờ. Máy hỏng? Chỉ một chạm để báo cho chủ trọ.</p>
+</blockquote>
+<h4>Cảnh C6 — Kiểm thử (3:00–3:35)</h4>
+<p><strong>Hình:</strong> biểu đồ cột vòng 1 → vòng 2; ảnh buổi thử (không lộ mặt); cảnh trước/sau của một thay đổi. <strong>Chữ:</strong> &quot;2 vòng · [n] người · HY1–HY4&quot;.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Nhóm thử nghiệm hai vòng với [n] người. Vòng một, [x] trên [y] người xếp lượt thành công. Sau khi phóng to nút và đổi bố cục, vòng hai đạt [z]. Một bạn nói: [trích lời thật].</p>
+</blockquote>
+<h4>Cảnh C7 — Tác động (3:35–3:55)</h4>
+<p><strong>Hình:</strong> công thức ΔT với số đo thật; 3 biểu tượng người dùng · chủ trọ · hàng xóm.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Nếu mỗi sinh viên tiết kiệm [Δt] phút mỗi lần giặt, một nhà trọ tiết kiệm [X] giờ mỗi tuần, chủ trọ có dữ liệu giờ cao điểm, và hàng xóm bớt xích mích.</p>
+</blockquote>
+<h4>Cảnh C8 — Kết (3:55–4:05)</h4>
+<p><strong>Hình:</strong> logo, mã QR demo, tên nhóm.</p>
+<p><strong>Lời dẫn:</strong></p>
+<blockquote>
+<p>Lượt Giặt: biết lượt, biết giờ, không cần cài ứng dụng. Cảm ơn bạn đã xem.</p>
+</blockquote>
+<p><strong>Checklist sản xuất:</strong> (1) quay cảnh C1 và ảnh QR/rổ/biển ở khu giặt thật; (2) ghi màn hình demo (OBS hoặc trình ghi màn hình điện thoại); (3) thu lời dẫn bằng mic ngoài, nơi yên tĩnh; (4) dựng, thêm phụ đề; (5) kiểm: độ dài 3:00–5:00, chữ đọc được trên điện thoại, không lộ người/đồ cá nhân, nhạc có nguồn; (6) xuất MP4 và đặt tên đúng.</p>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-D" open>
+      <summary><span class="source-index">D / ĐẶC TẢ WEB + PROTOTYPE</span><span class="source-summary">## PHẦN D — ĐẶC TẢ WEB</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN D — ĐẶC TẢ WEB</h2>
+<p>Có hai sản phẩm web khác nhau, đừng nhập làm một:</p>
+<table>
+<thead>
+<tr>
+  <th>Mã</th>
+  <th>Tên</th>
+  <th>Mục đích</th>
+  <th>Gợi ý kỹ thuật</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>W1</td>
+  <td>Web trình diễn</td>
+  <td>Kể câu chuyện dự án (thay hoặc cùng slide), chia sẻ đường dẫn</td>
+  <td>Một file HTML tĩnh, cuộn dọc; tránh phụ thuộc CDN (nếu dùng, kèm ảnh tĩnh dự phòng)</td>
+</tr>
+<tr>
+  <td>W2</td>
+  <td>Prototype &quot;Lượt Giặt&quot;</td>
+  <td>Bản mẫu để kiểm thử và demo</td>
+  <td>HTML/CSS/JS thuần; trạng thái lưu trong <code>localStorage</code>; không backend; mobile-first 360–430 px</td>
+</tr>
+</tbody>
+</table>
+<h3>D1. W1 — Cấu trúc web trình diễn</h3>
+<table>
+<thead>
+<tr>
+  <th>Mục (id)</th>
+  <th>Nội dung nguồn</th>
+  <th>Thành phần giao diện</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>#hero</code></td>
+  <td>Tên đề tài, câu hỏi mở đầu (slide 1)</td>
+  <td>Tiêu đề lớn + mã QR mở W2</td>
+</tr>
+<tr>
+  <td><code>#boi-canh</code></td>
+  <td>Mục 2.1</td>
+  <td>Hành trình (journey) + accordion bảng đối sánh giải pháp</td>
+</tr>
+<tr>
+  <td><code>#quy-trinh</code></td>
+  <td>Mục 2.2–2.3</td>
+  <td>5 tab Empathize → Test; mỗi tab gắn nhãn kỹ thuật (Câu 1)</td>
+</tr>
+<tr>
+  <td><code>#y-tuong</code></td>
+  <td>Mục 2.4</td>
+  <td>Mind Map tương tác (bấm nhánh mở ý tưởng) + biểu đồ thanh điểm A/B/C</td>
+</tr>
+<tr>
+  <td><code>#prototype</code></td>
+  <td>Mục 2.5</td>
+  <td><code>iframe</code> W2 + video 25 giây</td>
+</tr>
+<tr>
+  <td><code>#kiem-thu</code></td>
+  <td>Mục 2.6–2.7</td>
+  <td>Biểu đồ cột vòng 1 → vòng 2 cho HY1–HY4</td>
+</tr>
+<tr>
+  <td><code>#tac-dong</code></td>
+  <td>Mục 2.7</td>
+  <td>Thanh trượt N, f, t_trước, t_sau → tính ΔT trực tiếp</td>
+</tr>
+<tr>
+  <td><code>#nhom</code></td>
+  <td>G4, A7</td>
+  <td>Thành viên, phân công, tài liệu tham khảo</td>
+</tr>
+</tbody>
+</table>
+<h3>D2. W2 — Prototype &quot;Lượt Giặt&quot;</h3>
+<p><strong>Mã giả (máy trạng thái + hàng chờ):</strong></p>
+<pre><code class="language-text">STATE  ∈ { FREE, RUNNING(owner, t_end), DONE(owner, t_done) }
+QUEUE  := hàng đợi FIFO các số phòng
+G      := thời gian ân hạn (mặc định 10 phút, chỉnh được)
+HOLD   := thời gian giữ chỗ cho người kế tiếp (mặc định 5 phút)
+
+on scan(room):
+    if STATE = FREE and (QUEUE rỗng or head(QUEUE) = room): hiện [Bắt đầu giặt]
+    else if STATE = FREE:  hiện &quot;Đến lượt phòng head(QUEUE)&quot; + [Xếp lượt]
+    else:                  hiện thời gian còn lại + [Xếp lượt]
+
+on start(room, program):
+    t_end := now + duration[program]
+    STATE := RUNNING(room, t_end)
+    bỏ room khỏi QUEUE (nếu có)
+    hẹn nhắc(room,        t_end - 5 phút, &quot;Sắp xong&quot;)
+    hẹn nhắc(head(QUEUE), t_end - 5 phút, &quot;Chuẩn bị đến lượt&quot;)
+
+on time = t_end:
+    STATE := DONE(owner, t_done = t_end)
+    nhắc(owner, &quot;Giặt xong, hãy lấy đồ&quot;)
+
+on time = t_done + G:
+    mở nút [Nhắc nhẹ] cho head(QUEUE); gợi ý dùng rổ chờ
+
+on take_out(owner):
+    STATE := FREE
+    nhắc(head(QUEUE), &quot;Đến lượt bạn, giữ chỗ trong HOLD phút&quot;)
+    nếu quá HOLD mà chưa start: pop(QUEUE) và nhắc người kế tiếp
+</code></pre>
+<p><strong>Mô hình dữ liệu mẫu</strong> (thời lượng chế độ giặt <code>[CẦN SỐ THẬT: đo trên máy thật]</code>):</p>
+<pre><code class="language-json">{
+  &quot;machines&quot;: [
+    { &quot;id&quot;: &quot;M1&quot;, &quot;name&quot;: &quot;Máy 1 - sân thượng&quot;, &quot;state&quot;: &quot;FREE&quot;, &quot;owner&quot;: null, &quot;tEnd&quot;: null }
+  ],
+  &quot;queue&quot;: [
+    { &quot;machine&quot;: &quot;M1&quot;, &quot;room&quot;: &quot;305&quot;, &quot;joinedAt&quot;: &quot;2026-12-04T20:10:00+07:00&quot; }
+  ],
+  &quot;settings&quot;: {
+    &quot;graceMinutes&quot;: 10,
+    &quot;holdMinutes&quot;: 5,
+    &quot;programs&quot;: { &quot;nhanh&quot;: 30, &quot;thuong&quot;: 45, &quot;nang&quot;: 75 }
+  }
+}
+</code></pre>
+<p><strong>Yêu cầu chức năng và giao diện:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Màn</th>
+  <th>Chức năng chính</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S1 Trạng thái máy</td>
+  <td>Trống / Đang giặt (còn mm phút) / Xong – chờ lấy đồ, thể hiện bằng màu + biểu tượng + chữ</td>
+</tr>
+<tr>
+  <td>S2 Xếp lượt</td>
+  <td>Vào hàng chờ bằng số phòng; thấy thứ tự và giờ dự kiến</td>
+</tr>
+<tr>
+  <td>S3 Bắt đầu giặt</td>
+  <td>Chọn chế độ Nhanh / Thường / Nặng <code>[CẦN SỐ THẬT: đo thời gian trên máy thật]</code></td>
+</tr>
+<tr>
+  <td>S4 Đang giặt</td>
+  <td>Đếm ngược; &quot;Thêm 5 phút&quot;; &quot;Tôi đã lấy đồ&quot;</td>
+</tr>
+<tr>
+  <td>S5 Nhắc &amp; bàn giao</td>
+  <td>Nhắc trước 5 phút; nhắc lấy đồ; &quot;Nhắc nhẹ&quot; cho người kế tiếp</td>
+</tr>
+<tr>
+  <td>S6 Báo sự cố</td>
+  <td>Một chạm: máy hỏng / hết nước / bẩn → gửi chủ trọ</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>S7 (chủ trọ) tùy chọn: giờ cao điểm và sự cố đang mở.</li>
+<li><strong>Chế độ demo</strong> <code>?demo=1</code>: <code>timeScale = 60</code> (1 giây thật = 1 phút mô phỏng) để trình bày chu trình 45 phút trong vài chục giây; nút &quot;Đặt lại dữ liệu&quot;; dữ liệu mẫu 3 phòng.</li>
+<li><strong>Biến thể A/B cho HY4:</strong> <code>?v=A</code> nút &quot;Xếp lượt&quot; lớn giữa màn hình; <code>?v=B</code> nút nhỏ trong thẻ máy.</li>
+<li>Trạng thái thể hiện bằng <strong>màu + biểu tượng + chữ</strong> (không chỉ màu): Trống (xanh lá, dấu tích) · Đang giặt (cam, đồng hồ) · Xong – chờ lấy (đỏ, chuông). Token gợi ý: <code>--free:#1E8E3E; --run:#F29900; --done:#D93025; --ink:#1F2937; --bg:#F8FAFC</code>.</li>
+<li>Cỡ chữ ≥ 16 px; nút ≥ 48 px; tương phản ≥ 4,5:1; tiếng Việt có dấu.</li>
+<li>Chỉ lưu số phòng, không thu thập dữ liệu cá nhân khác.</li>
+</ul>
+<p><strong>Nhắc/thông báo — ba lớp, thử từng lớp:</strong> (1) trong trang: hiển thị + rung + âm; (2) Web Push (Android/Chrome; trên iPhone thường phải thêm trang vào Màn hình chính — cần kiểm tra); (3) nhắc bằng lịch/báo thức có sẵn trên điện thoại (ví dụ tệp <code>.ics</code> có báo thức) — chưa chắc chạy giống nhau trên iOS và Android. <strong>Phải thử trên máy thật</strong> và ghi kết quả vào mục Test.</p>
+<p><strong>Nghiệm thu W2:</strong></p>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Làm đủ T1–T5 mà không cần giải thích</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Mở trong ≤ 5 giây trên 4G (tiêu chí C1)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Tác vụ chính ≤ 3 chạm (tiêu chí C2)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Chạy được offline sau lần tải đầu hoặc là một file duy nhất</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Có chế độ demo ×60 và nút đặt lại</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Không có dữ liệu cá nhân ngoài số phòng</li>
+</ul>
+<h3>D3. Lời nhắc mẫu để dựng từ file này</h3>
+<ul>
+<li><strong>W2:</strong> &quot;Dựng prototype web một file HTML/CSS/JS thuần cho 'Lượt Giặt' theo mục D2 của file đính kèm: 6 màn hình S1–S6, mã giả, mô hình dữ liệu, <code>?demo=1</code> (×60), <code>?v=A/B</code>; mobile-first; tiếng Việt.&quot;</li>
+<li><strong>W1:</strong> &quot;Dựng web trình diễn một file theo mục D1; nội dung lấy từ mục 2.1–2.7; để trống các ô <code>[CẦN SỐ THẬT]</code> dạng biến để tôi điền.&quot;</li>
+<li><strong>Slide:</strong> &quot;Dựng 12 slide 16:9 theo Phần B: tiêu đề là câu khẳng định, mỗi slide một hình; đặt lời thoại vào ghi chú diễn giả.&quot;</li>
+<li><strong>Video:</strong> &quot;Dựng storyboard và file phụ đề (.srt) theo Phần C.&quot;</li>
+</ul>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-E" >
+      <summary><span class="source-index">E / THU THẬP DỮ LIỆU</span><span class="source-summary">## PHẦN E — BỘ CÔNG CỤ THU THẬP DỮ LIỆU THẬT</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN E — BỘ CÔNG CỤ THU THẬP DỮ LIỆU THẬT</h2>
+<h3>E1. Lời xin phép (đọc đầu mỗi cuộc phỏng vấn/quan sát)</h3>
+<blockquote>
+<p>&quot;Chào bạn, tụi mình là sinh viên PTIT, đang làm bài môn Kỹ năng đổi mới sáng tạo về việc dùng chung máy giặt ở nhà trọ. Bạn cho tụi mình hỏi khoảng 15 phút được không? Bạn có thể bỏ qua câu nào không muốn trả lời. Tụi mình chỉ ghi ẩn danh (SV1, SV2…), không chụp bạn hay đồ của bạn. Nếu bạn đồng ý, tụi mình ghi âm để khỏi sót; không thì chỉ ghi chép.&quot;</p>
+</blockquote>
+<p>Với chủ trọ/BQL dùng xưng hô trang trọng (&quot;dạ, chào anh/chị…&quot;) và nói rõ chỉ dùng cho bài học.</p>
+<h3>E2. Phỏng vấn sinh viên (PV1–PV12) [BG tr.37–38]</h3>
+<p>Mỗi cuộc ≤ 3 người phỏng vấn: một hỏi, một ghi, một quan sát. Hỏi &quot;vì sao?&quot; nhiều lần; chấp nhận im lặng; ghi nguyên văn; không gợi đáp án.</p>
+<table>
+<thead>
+<tr>
+  <th>PV</th>
+  <th>Câu hỏi</th>
+  <th>Mục đích</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Bạn ở đâu, ở cùng mấy người, nhà có bao nhiêu phòng và máy giặt?</td>
+  <td>Gợi mở, bối cảnh</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Một tuần bạn giặt mấy lần, thường lúc nào?</td>
+  <td>Gợi mở, tần suất</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Kể lại lần giặt gần nhất, từ lúc quyết định giặt đến lúc phơi xong</td>
+  <td>Gợi mở, hành trình</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Lần nào bạn bực hoặc mất thời gian nhất? Chuyện gì, vì sao?</td>
+  <td>Nỗi đau</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Bạn biết máy bận hay trống bằng cách nào? Có lần đi vô ích không, mấy lần/tuần?</td>
+  <td>H1</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Khi máy bận bạn làm gì? Việc xếp lượt diễn ra thế nào?</td>
+  <td>H3</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Bạn từng gặp đồ người khác còn trong máy khi máy đã xong? Bạn xử lý thế nào, cảm giác ra sao?</td>
+  <td>H2</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Bạn từng quên lấy đồ chưa? Chuyện gì xảy ra sau đó?</td>
+  <td>H2</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Điều gì khiến bạn ngại nhắc người khác?</td>
+  <td>H6</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Nếu ước được một điều về máy giặt chung, đó là gì? Vì sao?</td>
+  <td>Mong muốn</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Cách nhắc nào bạn ít bỏ lỡ nhất (rung, báo thức, Zalo…)?</td>
+  <td>Thiết kế nhắc</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Bạn có sẵn lòng quét QR hoặc dùng trang web (không cài app) cho việc này không? Vì sao?</td>
+  <td>Giả định (a)</td>
+</tr>
+</tbody>
+</table>
+<p>Kết thúc: tóm tắt ý chính để bạn xác nhận, hỏi &quot;còn điều gì bạn muốn thêm?&quot;, cảm ơn.</p>
+<h3>E3. Phỏng vấn chủ trọ / BQL (PC1–PC6) [BG tr.37–38]</h3>
+<table>
+<thead>
+<tr>
+  <th>PC</th>
+  <th>Câu hỏi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Nhà có bao nhiêu phòng, bao nhiêu máy giặt dùng chung? Ai mua, ai bảo trì, điện nước tính thế nào?</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Thường có phản ánh hay khiếu nại gì liên quan máy giặt? Lần gần nhất là chuyện gì?</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Máy hỏng hoặc bẩn thì anh/chị biết bằng cách nào, thường sau bao lâu?</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Hiện có quy ước gì về giờ giặt, thời gian chờ, lấy đồ? Có hiệu quả không?</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Anh/chị muốn biết thông tin gì (giờ cao điểm, sự cố)? Chi phí và công sức nào chấp nhận được?</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Anh/chị thấy sao nếu dán mã QR và đặt rổ chờ đồ cạnh máy? Điều gì khiến anh/chị lo ngại?</td>
+</tr>
+</tbody>
+</table>
+<h3>E4. Phiếu quan sát công khai [BG tr.38–39]</h3>
+<p>Xin phép trước; ghi giờ, không ghi tên, không chụp mặt hay đồ.</p>
+<table>
+<thead>
+<tr>
+  <th>Giờ</th>
+  <th>Trạng thái máy</th>
+  <th style="text-align:right">Số người chờ</th>
+  <th style="text-align:right">Thời gian chờ (phút)</th>
+  <th>Hành vi quan sát</th>
+  <th>Lời nói / tương tác</th>
+  <th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td></td>
+  <td></td>
+  <td style="text-align:right"></td>
+  <td style="text-align:right"></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h3>E5. Khảo sát trực tuyến (Q1–Q15) — dùng Google Forms, mục tiêu ≥ 30 phản hồi</h3>
+<table>
+<thead>
+<tr>
+  <th>Q</th>
+  <th>Câu hỏi</th>
+  <th>Dạng trả lời</th>
+  <th>Dùng để kiểm chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Bạn đang ở KTX, nhà trọ hay khác? Khu vực nào?</td>
+  <td>Chọn 1 + điền</td>
+  <td>Bối cảnh</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Nhà bạn có bao nhiêu phòng và bao nhiêu máy giặt dùng chung?</td>
+  <td>Số</td>
+  <td>Bối cảnh</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Một tuần bạn giặt mấy lần?</td>
+  <td>0–1 / 2–3 / ≥ 4</td>
+  <td>f trong công thức ΔT</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Bạn thường giặt vào khung giờ nào?</td>
+  <td>Chọn nhiều</td>
+  <td>H4</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Tuần qua, bao nhiêu lần bạn lên khu giặt nhưng máy đang bận?</td>
+  <td>0 / 1 / 2 / ≥ 3</td>
+  <td>H1</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Trung bình mỗi lần giặt, bạn mất bao nhiêu phút đi lại và chờ vô ích?</td>
+  <td>Số phút</td>
+  <td>H1; <span class="math">\(t_{\text{trước}}\)</span></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Bạn biết máy bận hay trống bằng cách nào?</td>
+  <td>Đi xem / nhắn nhóm / hỏi bạn / khác</td>
+  <td>H1, H3</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Bạn từng gặp đồ người khác còn trong máy khi máy đã xong?</td>
+  <td>Chưa / 1–2 lần / nhiều lần</td>
+  <td>H2</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Bạn từng quên lấy đồ làm người khác phải chờ?</td>
+  <td>Chưa / 1–2 lần / nhiều lần</td>
+  <td>H2</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Mức phiền toái chung của việc dùng máy giặt chung</td>
+  <td>Likert 1–5</td>
+  <td>Tổng quan</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Bạn có ngại khi phải nhắc người khác lấy đồ?</td>
+  <td>Likert 1–5</td>
+  <td>H6</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Bạn sẵn lòng quét QR để xem trạng thái/xếp lượt mà không cần cài app?</td>
+  <td>Likert 1–5</td>
+  <td>Giả định (a)</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Cách nhắc nào bạn ít bỏ lỡ nhất?</td>
+  <td>Rung/báo thức · Zalo · thông báo web · khác</td>
+  <td>Thiết kế nhắc</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>Sau khi máy xong bao nhiêu phút thì bạn chấp nhận người sau nhắc hoặc chuyển đồ sang rổ chờ?</td>
+  <td>5 / 10 / 15 / 20 / không chấp nhận</td>
+  <td>Tham số G</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td>Góp ý tự do</td>
+  <td>Văn bản</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h3>E6. Kịch bản kiểm thử [BG tr.62–64, 66–68]</h3>
+<p><strong>Đọc mở đầu:</strong> &quot;Tụi mình đang thử một bản mẫu chưa hoàn chỉnh. Bạn không bị đánh giá — nếu thấy khó thì đó là lỗi của bản mẫu. Bạn cứ nghĩ gì nói nấy khi thao tác. Tụi mình có ghi chép, và ghi âm nếu bạn đồng ý.&quot;</p>
+<p><strong>Tình huống:</strong> &quot;8 giờ tối, bạn vừa học xong và muốn giặt một mẻ đồ. Bạn đang ở phòng và chưa biết máy có trống không.&quot;</p>
+<table>
+<thead>
+<tr>
+  <th>Nhiệm vụ</th>
+  <th>Yêu cầu</th>
+  <th>Thành công khi</th>
+  <th>Ghi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>T1</td>
+  <td>Cho biết máy đang ở trạng thái nào</td>
+  <td>Đọc đúng</td>
+  <td>Giây</td>
+</tr>
+<tr>
+  <td>T2</td>
+  <td>Vào hàng chờ cho phòng của bạn</td>
+  <td>Phòng xuất hiện trong danh sách</td>
+  <td>Số chạm, lỗi</td>
+</tr>
+<tr>
+  <td>T3</td>
+  <td>(Máy đã trống) Bắt đầu giặt, chế độ Thường</td>
+  <td>Bộ đếm chạy</td>
+  <td>Giây, lỗi</td>
+</tr>
+<tr>
+  <td>T4</td>
+  <td>Bạn nhận nhắc &quot;Giặt xong&quot; — hãy báo đã lấy đồ</td>
+  <td>Trạng thái về Trống</td>
+  <td>Giây, lỗi</td>
+</tr>
+<tr>
+  <td>T5</td>
+  <td>Máy kêu to bất thường — hãy báo sự cố</td>
+  <td>Báo gửi đi</td>
+  <td>Giây, lỗi</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Câu hỏi sau thử</strong> (mở, trung lập): phần nào dễ nhất/khó nhất? có lúc nào bạn phân vân? về quy ước &quot;quá G phút thì nhắc nhẹ/rổ chờ&quot;, bạn chấm mấy điểm (1–5) và vì sao? bạn mong có thêm gì? chấm tổng thể 1–5.</p>
+<p><strong>Quy tắc người quan sát:</strong> ghi giờ, lỗi, chỗ dừng lâu, câu nói, nét mặt; không dạy cách dùng; không dẫn dắt (tránh &quot;bạn thấy cái này tiện đúng không?&quot;); nhắc người thử &quot;nghĩ thành tiếng&quot; [BG tr.63].</p>
+<h3>E7. Công thức tổng hợp</h3>
+<ul>
+<li>Tỷ lệ hoàn thành: <span class="math">\(\text{CR}=\dfrac{n_{\text{ok}}}{n}\times 100\%\)</span></li>
+<li>Thời gian trung bình và độ lệch chuẩn: <span class="math">\(\bar t=\dfrac{1}{n}\sum_{i=1}^{n}t_i\)</span>, <span class="math">\(\; s=\sqrt{\dfrac{1}{n-1}\sum_{i=1}^{n}(t_i-\bar t)^2}\)</span></li>
+<li>Điểm Likert trung bình: <span class="math">\(\bar L=\dfrac{1}{n}\sum_{i=1}^{n}L_i\)</span></li>
+<li>Lỗi trung bình mỗi người: <span class="math">\(\text{ER}=\dfrac{\text{tổng số lỗi}}{n}\)</span></li>
+</ul>
+<p>Mẫu nhỏ: luôn ghi x/n cạnh phần trăm, nêu cỡ mẫu, và không kết luận &quot;có ý nghĩa thống kê&quot;.</p>
+<h3>E8. Mẫu bảng gom nhóm (affinity)</h3>
+<table>
+<thead>
+<tr>
+  <th>Ghi chú nguyên văn (ẩn danh)</th>
+  <th>Cụm</th>
+  <th>Insight rút ra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>[CẦN SỐ THẬT]</code></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-F" >
+      <summary><span class="source-index">F / ÔN VẤN ĐÁP</span><span class="source-summary">## PHẦN F — ÔN VẤN ĐÁP (5 PHÚT)</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN F — ÔN VẤN ĐÁP (5 PHÚT)</h2>
+<p>Mỗi câu trả lời ≤ 30 giây: nêu ý chính, rồi một ví dụ lấy từ dự án. Chỗ <code>[…]</code> phải thay bằng sự việc thật của nhóm.</p>
+<ol>
+<li><strong>Vì sao Empathize là bước quan trọng nhất? Bỏ qua thì sao?</strong> Vì nó cho biết vấn đề <em>của người dùng</em>, không phải giả định của nhóm; bỏ qua dễ &quot;giải sai vấn đề&quot; [BG tr.31]. Ví dụ quán cà phê thứ hai: chất lượng không đổi nhưng nhu cầu khách khác hẳn, chỉ quan sát mới thấy [BG tr.33]. Ở dự án: <code>[CẦN SỐ THẬT: điều dữ liệu làm đổi giả thuyết]</code>.</li>
+<li><strong>Ba kỹ thuật khác nhau thế nào, nhóm dùng ở đâu?</strong> Brainstorming mở rộng số lượng; Mind Map tạo cấu trúc; SCAMPER đào sâu cái đã có. Nhóm dùng nối tiếp ở mục 2.4, rồi chấm điểm để hội tụ [BG tr.15–20, 49–51].</li>
+<li><strong>Vì sao tách sinh ý tưởng và đánh giá?</strong> Phán xét sớm làm người ta ngại nói và loại ý lạ trước khi kịp phát triển; tách ra để tăng số lượng và độ đa dạng, rồi đánh giá bằng tiêu chí [BG tr.19, 49].</li>
+<li><strong>Vì sao dùng &quot;danh nghĩa nhóm&quot; trước &quot;truyền đuốc&quot;?</strong> Để ai cũng có ý trên giấy trước khi bị người nói nhiều ảnh hưởng; sau đó truyền đuốc để xây trên ý của nhau [BG tr.19].</li>
+<li><strong>POV là gì, vì sao không chứa giải pháp?</strong> POV = [người dùng cụ thể] cần một cách để [nhu cầu cốt lõi] bởi vì [insight]. Chứa giải pháp sẽ thu hẹp tư duy ở bước Ideate [BG tr.43–44]. POV của nhóm: xem mục 2.3.</li>
+<li><strong>Nguyên nhân gốc của nhóm là gì?</strong> Chuỗi 5 Whys dẫn tới: thiếu cách chia sẻ trạng thái và lượt với chi phí thấp, gắn với quy ước ứng xử chung [BG tr.45–46].</li>
+<li><strong>Bảng tính điểm có khách quan không?</strong> Tiêu chí và trọng số thống nhất trước khi chấm; mỗi người chấm độc lập rồi lấy trung bình; kiểm tra độ nhạy bằng cách đổi trọng số ±1. Đây là công cụ hỗ trợ quyết định, không thay phán đoán [BG tr.50–51].</li>
+<li><strong>Vì sao dùng cả prototype giấy và web?</strong> Giấy nhanh, rẻ, dễ sửa nhưng thiếu chân thực; web chân thực hơn nhưng tốn công và khiến người dùng chú ý vẻ ngoài. Dùng giấy trước, web sau [BG tr.54–55].</li>
+<li><strong>Thử với 8 người có đủ không?</strong> Mục tiêu là tìm điểm cần sửa, không phải chứng minh thống kê; bài giảng gợi ý 3–7 người/vòng và lặp nhiều vòng [BG tr.63]. Nhóm báo số thô (x/n) và nêu hạn chế; bước sau là pilot nhiều ngày.</li>
+<li><strong>Phản hồi mâu thuẫn thì xử lý thế nào?</strong> Gom vào lưới phản hồi, tìm mẫu lặp, đối chiếu persona/POV/tiêu chí thiết kế, thử A/B nếu cần, ghi lại lý do chọn [BG tr.68, 71]. Ví dụ: <code>[CẦN SỐ THẬT]</code>.</li>
+<li><strong>Khác gì Çamaşırhanem hay WashAlert?</strong> Ý tưởng &quot;QR + hàng chờ&quot; không mới tuyệt đối. Đóng góp của nhóm: bối cảnh nhà trọ Việt Nam, không phần cứng và không cài app, quy ước bàn giao (nhắc nhẹ + rổ chờ), dữ liệu thấu cảm riêng, góc nhìn chủ trọ. Đây là đổi mới gia tăng.</li>
+<li><strong>Đây là loại đổi mới nào?</strong> Theo OECD (bài giảng): đổi mới sản phẩm (dịch vụ mới hoặc được cải tiến) kèm đổi mới quy trình (cách xếp lượt, bàn giao); theo mức độ là gia tăng; theo phạm vi tác động là cục bộ; giá trị là thời gian, trật tự, thông tin cho chủ trọ [BG tr.4–5].</li>
+<li><strong>Hạn chế lớn nhất?</strong> Thời điểm xong do người dùng tự khai (không cảm biến) nên có sai số; thông báo iOS/Android chưa kiểm chứng đầy đủ; mẫu nhỏ. Cách giảm: ổ cắm đo công suất, pilot nhiều ngày.</li>
+<li><strong>Có phải quay lại bước trước không?</strong> Có, Design Thinking là vòng lặp [BG tr.30, 71]. Ví dụ: <code>[CẦN SỐ THẬT: sau vòng 1 quay lại … vì …]</code>.</li>
+<li><strong>Đạo đức và quyền riêng tư?</strong> Xin phép, ẩn danh, không chụp người hay đồ cá nhân; trang web chỉ lưu số phòng; ghi âm khi được đồng ý [BG tr.38–39].</li>
+<li><strong>Vì sao không làm app?</strong> Tiêu chí C1 (không cài), thời gian và chi phí; web đủ để kiểm chứng giả thuyết; app gốc là bước sau nếu cần thông báo ổn định.</li>
+<li><strong>Làm sao biết giải pháp thật sự hiệu quả?</strong> Hiện mới có kết quả thử nghiệm nguyên mẫu và công thức ΔT; để khẳng định cần pilot nhiều ngày, đo lại <span class="math">\(t_{\text{trước}}\)</span> và <span class="math">\(t_{\text{sau}}\)</span>.</li>
+<li><strong>Ai làm phần nào?</strong> Mỗi người nêu một đóng góp cụ thể theo phiếu đánh giá (G4) và chỉ ra nơi đóng góp đó trong báo cáo.</li>
+<li><strong>Câu bẫy — &quot;Mind Map kích hoạt hai bán cầu não, đúng không?&quot;</strong> Bài giảng nêu đúng như vậy: sơ đồ tư duy giúp kích hoạt đồng thời hai bán cầu não, từ đó tăng cường phân tích logic, tư duy hình tượng, trí nhớ và sáng tạo [BG tr.17]. Trả lời theo bài giảng, rồi gắn với cơ chế nhìn thấy được: từ khóa (logic) kết hợp hình ảnh, màu sắc (hình tượng) trên một cấu trúc nhánh. Nếu bị hỏi bằng chứng, nói thận trọng: <em>đó là kết luận của các nghiên cứu mà bài giảng dẫn; nhóm chỉ khẳng định lợi ích đã quan sát được — toàn cảnh, nhớ bằng từ khóa — vì một số nhà khoa học coi cách nói &quot;não trái – não phải&quot; là đơn giản hóa.</em></li>
+</ol>
+<hr />
+</div>
+    </details>
+<details class="source-panel" id="source-G" >
+      <summary><span class="source-index">G / NỘP BÀI</span><span class="source-summary">## PHẦN G — NỘP BÀI</span><b class="source-toggle">+</b></summary>
+      <div class="source-rendered"><h2>PHẦN G — NỘP BÀI</h2>
+<h3>G1. Bản cứng (mang vào ngày thi)</h3>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>02 quyển báo cáo (bản in, đóng quyển)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>01 phiếu đánh giá mức độ tham gia, có đủ chữ ký thành viên</li>
+</ul>
+<h3>G2. Bản mềm và tên file (theo đề)</h3>
+<table>
+<thead>
+<tr>
+  <th>File</th>
+  <th>Tên theo đề</th>
+  <th>Hạn gắn link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Báo cáo (PDF)</td>
+  <td><code>BCK_SKD1111_[số lớp]_[tên nhóm].pdf</code></td>
+  <td>08/12/2026</td>
+</tr>
+<tr>
+  <td>Slide</td>
+  <td><code>Slide_SKD1111_[số lớp]_[tên nhóm]</code> (đề không ghi đuôi file — hỏi GV; thường .pptx)</td>
+  <td>08/12/2026</td>
+</tr>
+<tr>
+  <td>Video thuyết trình</td>
+  <td><code>Video_SKD1111_[số lớp]_[tên nhóm]</code> (đề không ghi đuôi file; nên dùng .mp4 — hỏi GV)</td>
+  <td>Sau ca thi, chậm nhất 24 giờ</td>
+</tr>
+<tr>
+  <td>Phiếu đánh giá (scan)</td>
+  <td><code>PĐG_SKD1111_[số lớp]_[tên nhóm].pdf</code></td>
+  <td>Sau ca thi, chậm nhất 24 giờ</td>
+</tr>
+</tbody>
+</table>
+<p>Link do giảng viên gửi cho từng lớp.</p>
+<h3>G3. Định dạng báo cáo</h3>
+<ul>
+<li>Bìa theo mẫu; mục lục; đánh số trang; thống nhất phông chữ, cỡ chữ, giãn dòng.</li>
+<li>Đúng cấu trúc: Bìa → Mục lục → Lời mở đầu → Nội dung (Câu 1, Câu 2) → Kết luận → Tài liệu tham khảo → Slide trình bày.</li>
+<li>15–20 trang, <strong>đã gồm slide, 2 slide/trang</strong>; xuất PDF và kiểm tra lại số trang. Gợi ý định dạng và ngân sách trang: mục 0.7.</li>
+</ul>
+<h3>G4. Phân công 5 người (dùng điền phiếu đánh giá: nhiệm vụ, % hoàn thành, chữ ký)</h3>
+<table>
+<thead>
+<tr>
+  <th>Thành viên</th>
+  <th>Nhiệm vụ</th>
+  <th>Sản phẩm bàn giao</th>
+  <th>Hạn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>N1 (trưởng nhóm)</td>
+  <td>Điều phối; Câu 1, Lời mở đầu, Kết luận (viết ngay 05/12); ghép và định dạng báo cáo; nói slide 1–3</td>
+  <td>Báo cáo PDF</td>
+  <td>07/12</td>
+</tr>
+<tr>
+  <td>N2</td>
+  <td>Nghiên cứu người dùng (phỏng vấn, khảo sát, quan sát); mục 2.2–2.3; nói slide 4–5</td>
+  <td>Dữ liệu thô, mục 2.2–2.3</td>
+  <td>05/12</td>
+</tr>
+<tr>
+  <td>N3</td>
+  <td>Ideate và chấm điểm; thiết kế giải pháp; nói slide 6–7</td>
+  <td>Mục 2.4, sơ đồ</td>
+  <td>06/12</td>
+</tr>
+<tr>
+  <td>N4</td>
+  <td>Prototype web (W2) v1 (06/12) và v2; kiểm thử 2 vòng; nói slide 8–9</td>
+  <td>Bản mẫu, mục 2.5–2.6, số liệu</td>
+  <td>07/12</td>
+</tr>
+<tr>
+  <td>N5</td>
+  <td>Slide, video, mục 2.7; nói slide 10–12</td>
+  <td>Slide, video, mục 2.7</td>
+  <td>07/12</td>
+</tr>
+</tbody>
+</table>
+<p>Phiếu đánh giá chấm mức độ tham gia theo 5 mức của Phụ lục đề (&lt; 40% · 40–54% · 55–69% · 70–84% · 85–100%): mức cao nhất dành cho người chủ động tham gia mọi hoạt động nhóm và hoàn thành đúng hạn, chất lượng xuất sắc phần việc được giao. Ghi % đúng phần việc thực tế; mỗi người ký xác nhận.</p>
+<h3>G5. Tự kiểm trước khi nộp</h3>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Không còn thẻ <code>[CẦN SỐ THẬT]</code> hay <code>[GIẢ ĐỊNH]</code> trong bản nộp</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Mọi con số truy được về ghi chép/biểu mẫu gốc (lưu thư mục minh chứng)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Câu chữ do nhóm tự diễn đạt; tên giải pháp và ý tưởng chính không trùng nhóm khác (đề: giống nhóm khác = 0 điểm)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Ảnh không lộ mặt hay đồ cá nhân</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Mở lại từng nguồn web [6]–[13]: mô tả trong bảng 2.1 khớp trang nguồn (trang [9] có thể yêu cầu đăng nhập); nguồn [2]–[5] chỉ giữ nếu nhóm đã đối chiếu, nếu chưa thì bỏ khỏi danh sách và chỉ trích [1]</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Slide, báo cáo, video khớp số liệu với nhau</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Mỗi thành viên giải thích được 3 kỹ thuật và phần việc của mình</li>
+</ul>
+<h3>G6. Công cụ gợi ý</h3>
+<table>
+<thead>
+<tr>
+  <th>Việc</th>
+  <th>Công cụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Báo cáo</td>
+  <td>Word/Google Docs (dán từ file này); hoặc <code>pandoc SKD1111_De3_Bo_noi_dung.md -o bao_cao.docx</code> rồi chỉnh</td>
+</tr>
+<tr>
+  <td>Sơ đồ Mermaid</td>
+  <td>Dán vào mermaid.live, xuất PNG/SVG</td>
+</tr>
+<tr>
+  <td>Mind Map vẽ tay/số</td>
+  <td>XMind, Miro, Canva</td>
+</tr>
+<tr>
+  <td>Slide</td>
+  <td>PowerPoint, Google Slides, Canva</td>
+</tr>
+<tr>
+  <td>Video, ghi màn hình</td>
+  <td>CapCut, DaVinci Resolve; OBS</td>
+</tr>
+<tr>
+  <td>Web</td>
+  <td>Một file HTML; đăng bằng GitHub Pages hoặc Netlify (gói miễn phí)</td>
+</tr>
+</tbody>
+</table>
+<h3>G7. Đối chiếu bài giảng</h3>
+<p>Số &quot;tr.&quot; là số in ở chân trang của bài giảng (trang PDF = số in + 3).</p>
+<table>
+<thead>
+<tr>
+  <th>Nội dung trong file</th>
+  <th>Bài giảng (tr.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Phân loại đổi mới; định nghĩa ISO 56000</td>
+  <td>2–5</td>
+</tr>
+<tr>
+  <td>SCAMPER · Mind Map · Brainstorming</td>
+  <td>15–20</td>
+</tr>
+<tr>
+  <td>Quy trình 5 bước; Empathize (chân dung, bản đồ thấu cảm, phỏng vấn, quan sát, hành trình)</td>
+  <td>29–40</td>
+</tr>
+<tr>
+  <td>Define (POV, 5W1H, 5 Whys, xương cá, phản biện)</td>
+  <td>40–47</td>
+</tr>
+<tr>
+  <td>Ideate (chọn ý tưởng, bảng tính điểm)</td>
+  <td>47–51</td>
+</tr>
+<tr>
+  <td>Prototype (6 nguyên tắc, loại nguyên mẫu, 4 thành phần, phương pháp)</td>
+  <td>51–60</td>
+</tr>
+<tr>
+  <td>Test (chỉ số, kế hoạch, phương pháp, lưới phản hồi, lưới thử nghiệm)</td>
+  <td>61–71</td>
+</tr>
+<tr>
+  <td>Case study tham khảo cách trình bày (Good Kitchen, GE Healthcare, MoMo, Biti's Hunter)</td>
+  <td>73–81</td>
+</tr>
+</tbody>
+</table>
+</div>
+    </details></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top"><span>SKD1111 / PTIT</span><span>DESIGN THINKING · SHARED LAUNDRY</span></div>
+      <h2>LƯỢT GIẶT<span>.</span></h2><div class="footer-bottom"><span>Prototype học tập · không điều khiển máy giặt thật</span><span><a href="#top">BACK TO TOP ↑</a></span></div>
+    </footer>
+  </main>
+  <script type="application/json" id="project-meta">{"source":"SKD1111_De3_Bo_noi_dung.md","course":"SKD1111","solution":"Lượt Giặt","note":"Giả định và dữ liệu trống được giữ nguyên theo nguồn."}</script>
+</body></html>

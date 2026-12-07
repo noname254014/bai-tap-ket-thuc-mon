@@ -1,0 +1,36 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171717"><title>W2 / Lượt Giặt Prototype</title><link rel="stylesheet" href="css/prototype.css"><script defer src="js/prototype.js"></script></head><body>
+<header class="appbar"><a class="appbrand" href="index.html"> <b>LG</b><span>LƯỢT GIẶT <small>W2 / PROTOTYPE</small></span></a><div class="appbar-right"><span class="demo-pill" id="demo-pill">DEMO ×60</span><span class="variant-pill" id="variant-pill">VARIANT A</span><button class="icon-btn" id="reset-btn" type="button" title="Đặt lại dữ liệu">↻</button></div></header>
+<main class="app-layout">
+  <section class="machine-column">
+    <div class="machine-heading"><div><p class="kicker">MACHINE / M1</p><h1>Máy 1 <em>—</em> Sân thượng</h1><p class="sub">Một hàng chờ chung · chỉ dùng số phòng · không cần tài khoản</p></div><span class="demo-badge" id="demo-badge">LIVE SIMULATION</span></div>
+    <div class="machine-card">
+      <div class="machine-top"><span class="machine-model">WASH SYSTEM / 001</span><span class="machine-status" id="status-chip"><i></i><b>TRỐNG</b></span></div>
+      <div class="washer-view"><div class="washer-screen"><small>TIME REMAINING</small><strong id="countdown">--:--</strong><span id="owner-label">NO ACTIVE ROOM</span></div><div class="washer-door"><div class="door-glass"><div class="water-wave"></div><div class="door-shine"></div></div><div class="door-rim"></div></div></div>
+      <div class="machine-status-line"><span id="state-icon">✓</span><div><b id="state-title">Máy đang trống</b><small id="state-description">Bạn có thể bắt đầu giặt hoặc tham gia hàng chờ.</small></div></div>
+      <div class="primary-action" id="variant-a-area"><button class="primary-btn" id="primary-action" type="button">BẮT ĐẦU / XẾP LƯỢT <span>→</span></button></div>
+      <div class="machine-meta"><span>ROOM ID ONLY</span><span>UPDATED <b id="last-updated">NOW</b></span></div>
+    </div>
+    <div class="info-strip"><span>01 / SCAN QR</span><b>→</b><span>02 / JOIN QUEUE</span><b>→</b><span>03 / HANDOFF</span></div>
+    <div class="notice" id="notice" role="status" aria-live="polite">Prototype mô phỏng, không kết nối máy giặt thật.</div>
+  </section>
+  <section class="control-column">
+    <div class="panel queue-panel"><div class="panel-heading"><div><p class="kicker">FIFO / WAITING LIST</p><h2>Hàng chờ <span id="queue-count">0</span></h2></div><span class="panel-id">S2</span></div>
+      <form class="join-form" id="join-form"><label for="room-input">SỐ PHÒNG</label><div><input id="room-input" name="room" inputmode="numeric" maxlength="8" placeholder="Ví dụ: 305" required><button type="submit">+ THAM GIA</button></div></form>
+      <ol class="queue-list" id="queue-list"><li class="empty-queue">Chưa có phòng chờ.</li></ol>
+      <div class="queue-foot"><span>FIFO / VÀO TRƯỚC — ĐẾN TRƯỚC</span><span id="estimated-wait">WAIT —</span></div>
+    </div>
+    <div class="panel control-panel"><div class="panel-heading"><div><p class="kicker">S3 / START WASH</p><h2>Điều khiển</h2></div><span class="panel-id">S3—S5</span></div>
+      <div class="field-grid"><label>Phòng thao tác<select id="active-room"><option value="">Chọn phòng</option></select></label><label>Chế độ giặt<select id="program"><option value="nhanh">Nhanh · 30′*</option><option value="thuong" selected>Thường · 45′*</option><option value="nang">Nặng · 75′*</option></select></label></div>
+      <p class="field-hint">* Thời lượng demo tạm theo mô hình dữ liệu trong tài liệu; phải đo trên máy thật trước khi dùng thực tế.</p>
+      <div class="control-actions"><button class="action-btn action-dark" id="start-btn" type="button">BẮT ĐẦU GIẶT</button><button class="action-btn" id="takeout-btn" type="button" disabled>TÔI ĐÃ LẤY ĐỒ</button></div>
+      <div class="grace-row"><label>Ân hạn G <select id="grace"><option value="5">5 phút</option><option value="10" selected>10 phút</option><option value="15">15 phút</option><option value="20">20 phút</option></select></label><label>Giữ chỗ HOLD <select id="hold"><option value="3">3 phút</option><option value="5" selected>5 phút</option><option value="10">10 phút</option></select></label></div>
+      <div class="handoff-box" id="handoff-box"><span class="handoff-label">S5 / HANDOFF</span><p id="handoff-message">Khi giặt xong, hệ thống sẽ nhắc người đang giặt lấy đồ.</p><button id="gentle-reminder" type="button" disabled>NHẮC NHẸ NGƯỜI KẾ TIẾP</button></div>
+    </div>
+    <div class="panel issue-panel"><div class="panel-heading"><div><p class="kicker">S6 / REPORT AN ISSUE</p><h2>Báo sự cố</h2></div><span class="panel-id">S6</span></div><div class="issue-actions"><button data-issue="Máy hỏng" type="button">⚠ Máy hỏng</button><button data-issue="Hết nước" type="button">◌ Hết nước</button><button data-issue="Máy bẩn" type="button">✳ Máy bẩn</button></div><p class="field-hint">Bản mẫu chỉ ghi nhận sự cố cục bộ trên trình duyệt này; chưa gửi thông báo cho chủ trọ.</p><div id="issue-log" class="issue-log"></div></div>
+    <div class="panel owner-panel"><div class="panel-heading"><div><p class="kicker">S7 / OWNER VIEW · OPTIONAL</p><h2>Góc chủ trọ</h2></div><span class="panel-id">OPTIONAL</span></div><div class="owner-stats"><div><b id="stat-cycles">0</b><span>Chu trình đã chạy</span></div><div><b id="stat-issues">0</b><span>Sự cố đã ghi</span></div><div><b id="stat-queue">0</b><span>Phòng đang chờ</span></div></div><p class="field-hint">Chỉ là thống kê trên dữ liệu mô phỏng của thiết bị hiện tại.</p></div>
+  </section>
+</main>
+<footer class="app-footer"><span>SKD1111 / PROTOTYPE BUILD</span><span>KHÔNG KẾT NỐI PHẦN CỨNG · KHÔNG WEB PUSH</span><a href="index.html#prototype">← QUAY VỀ WEB TRÌNH DIỄN</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="confirm-reset"><form method="dialog"><h3>Đặt lại bản mẫu?</h3><p>Hàng chờ, trạng thái máy và nhật ký demo trên trình duyệt này sẽ được xóa.</p><div><button value="cancel">HỦY</button><button value="confirm" id="confirm-reset-btn">ĐẶT LẠI</button></div></form></dialog>
+</body></html>
