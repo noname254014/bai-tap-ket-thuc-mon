@@ -1,6 +1,6 @@
 (() => {
   const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-  const params=new URLSearchParams(location.search);const demo=params.get('demo')==='1';const variant=params.get('v')==='B'?'B':'A';
+  const params=new URLSearchParams(location.search);const embed=document.getElementById('proto-embed');const demo=embed?params.get('demo')!=='0':params.get('demo')==='1';const variant=params.get('v')==='B'?'B':'A';
   const timeScale=demo?60:1;const STORAGE='luotgiat-prototype-v1';const programMinutes={nhanh:30,thuong:45,nang:75};
   const now=()=>Date.now();const simMs=minutes=>minutes*60000/timeScale;
   let state={machine:{state:'FREE',owner:null,tEnd:null,tDone:null,graceMinutes:10,holdMinutes:5,holdUntil:null},queue:[],issues:[],cycles:0,startedAt:now(),notice:'Prototype mô phỏng, không điều khiển máy giặt thật.'};
@@ -13,7 +13,7 @@
   }
   function fmt(ms){const s=Math.max(0,Math.ceil(ms/1000));const m=Math.floor(s/60),r=s%60;return String(m).padStart(2,'0')+':'+String(r).padStart(2,'0');}
   function roomSelected(){return $('#active-room').value;}
-  function render(){normalize();const m=state.machine;$('#demo-pill').textContent=demo?'DEMO ×60':'NORMAL ×1';$('#variant-pill').textContent='VARIANT '+variant;document.body.classList.toggle('variant-b',variant==='B');$('#status-chip').className='machine-status '+(m.state==='RUNNING'?'running':m.state==='DONE'?'done':'');$('#status-chip b').textContent=m.state==='FREE'?'TRỐNG':m.state==='RUNNING'?'ĐANG GIẶT':'XONG';$('#owner-label').textContent=m.owner?`ROOM ${m.owner}`:'NO ACTIVE ROOM';$('#last-updated').textContent=new Date().toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  function render(){normalize();const m=state.machine;$('#demo-pill').textContent=demo?'DEMO ×60':'NORMAL ×1';$('#variant-pill').textContent='VARIANT '+variant;(embed||document.body).classList.toggle('variant-b',variant==='B');$('#status-chip').className='machine-status '+(m.state==='RUNNING'?'running':m.state==='DONE'?'done':'');$('#status-chip b').textContent=m.state==='FREE'?'TRỐNG':m.state==='RUNNING'?'ĐANG GIẶT':'XONG';$('#owner-label').textContent=m.owner?`ROOM ${m.owner}`:'NO ACTIVE ROOM';$('#last-updated').textContent=new Date().toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
     const left=m.state==='RUNNING'?m.tEnd-now():0;$('#countdown').textContent=m.state==='RUNNING'?fmt(left):m.state==='DONE'?'00:00':'--:--';
     $('#state-icon').textContent=m.state==='FREE'?'✓':m.state==='RUNNING'?'◷':'!';$('#state-title').textContent=m.state==='FREE'?'Máy đang trống':m.state==='RUNNING'?'Máy đang giặt':'Đã giặt xong — chờ lấy đồ';$('#state-description').textContent=m.state==='FREE'?'Bạn có thể bắt đầu giặt hoặc tham gia hàng chờ.':m.state==='RUNNING'?`Phòng ${m.owner} đang sử dụng. Thời gian còn lại được mô phỏng.`:`Phòng ${m.owner} cần lấy đồ. Sau ${m.graceMinutes} phút, người kế tiếp có thể nhắc nhẹ.`;$('.machine-status-line').className='machine-status-line '+(m.state==='RUNNING'?'running':m.state==='DONE'?'done':'');
     const main=$('#primary-action');if(m.state==='FREE'){main.innerHTML='BẮT ĐẦU / XẾP LƯỢT <span>→</span>';main.disabled=false;}else if(m.state==='RUNNING'){main.innerHTML='XẾP LƯỢT <span>→</span>';main.disabled=false;}else{main.innerHTML='MÁY ĐÃ XONG <span>✓</span>';main.disabled=true;}
